@@ -1,34 +1,34 @@
-# Functional Requirements  
-Below are the functional requeriments identified to date, categorized by their priority using the MoSCoW framework 
+# **Functional Requirements**
+Below are the functionals requirements identified to date, categorized by their priority using the MoSCoW framework.
 
-## Must  
+## **Must**  
 
-- R1: Enable a search bar for users.  
-- R2: Allow users to filter searches by socioeconomic status.  
-- R3: Allow users to filter searches by price.  
-- R4: Allow users to filter searches by district.  
-- R5: Enable site navigation without prior user registration.  
-- R6: Enable chat between the client and the seller.  
-- R7: Allow users to select a profile as either a client or a seller.  
-- R8: Allow users to publish a property, including all relevant details.  
+- **R1**: Allow users to search for properties.
+- **R2**: Allow users to filter property searches by socioeconomic status.  
+- **R3**: Allow users to filter property searches by price.  
+- **R4**: Allow users to filter property searches by district.  
+- **R5**: Allow access to property information without requiring a user account.  
+- **R6**: Enable direct communication between buyers and sellers through a messaging chat system.
+- **R7**: Allow users to register with a buyer or seller profile.  
+- **R8**: Allow sellers to publish properties with detailed information.  
 
-## Should  
+## **Should**  
 
-- R9: Enable fields for users to enter a username and password.  
-- R10: Enable a "Login" button.  
-- R11: Enable a "Sign Up" button.  
-- R12: Allow users to edit profile details.  
-- R13: Allow users to edit previously published listings.  
-- R14: Enable appointment scheduling with the seller for each listing through a calendar.  
+- **R9**: Allow users to authenticate on the platform using a username and password.  
+- **R10**: Allow users to log in to the platform.  
+- **R11**: Allow users to register on the platform.  
+- **R12**: Allow users to update and modify their profile information.  
+- **R13**: Allow sellers to edit the information of their published properties.  
+- **R14**: Allow buyers to schedule appointments with sellers to visit properties.  
 
-## Could  
+## **Could**  
 
-- R15: Enable a subscription for sellers to prioritize certain listings.  
-- R16: Allow users to pay for subscriptions online.  
-- R17: Allow users to rate listings using a star system.  
-- R18: Add an interactive map for better visualization of property locations.  
-- R19: Enable a "Favorites" button for each property.  
+- **R15**: Allow sellers to highlight their properties through a premium subscription.  
+- **R16**: Allow users to pay for subscriptions online.  
+- **R17**: Allow buyers to rate properties using a review system.  
+- **R18**: Allow users to view property locations on an interactive map.  
+- **R19**: Allow users to mark properties as favorites for later reference.  
 
-## Won't  
+## **Won’t**  
 
-- R20: Implement a property auction system.  
+- **R20**: Implement a property auction system
