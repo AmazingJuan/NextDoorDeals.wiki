@@ -14,12 +14,12 @@ Below are the functionals requirements identified to date, categorized by their 
 
 ## **Should**  
 
-- **R9**: Allow users to authenticate on the platform using a username and password.  
-- **R10**: Allow users to log in to the platform.  
-- **R11**: Allow users to register on the platform.  
-- **R12**: Allow users to update and modify their profile information.  
-- **R13**: Allow sellers to edit the information of their published properties.  
-- **R14**: Allow buyers to schedule appointments with sellers to visit properties.  
+- **R9**: Allow users to log in to the platform.  
+- **R10**: Allow users to register on the platform.  
+- **R11**: Allow users to update and modify their profile information.  
+- **R12**: Allow sellers to edit the information of their published properties.  
+- **R13**: Allow buyers to request an appointment with sellers to visit properties.  
+- **R14**: Allow sellers to accept or reject an appointment requested by a buyer.
 
 ## **Could**  
 
