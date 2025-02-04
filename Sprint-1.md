@@ -9,8 +9,8 @@ Below are the functionals requirements identified to date, categorized by their 
 - **R2**: Allow users to filter property searches by socioeconomic status.  
 - **R3**: Allow users to filter property searches by price.  
 - **R4**: Allow users to filter property searches by district.  
-- **R5**: Allow users to visualize other people profiles.  
-- **R6**: Enable direct communication between buyers and sellers.
+- **R5**: *Allow users to visualize other people profiles.*  
+- **R6**: *Provide buyers and sellers a chat.*
 - **R7**: Allow users to register with a buyer or seller profile.  
 - **R8**: Allow sellers to publish properties with detailed information.  
 
@@ -21,7 +21,7 @@ Below are the functionals requirements identified to date, categorized by their 
 - **R11**: Allow users to update and modify their profile information.  
 - **R12**: Allow sellers to edit the information of their published properties.  
 - **R13**: Allow buyers to request an appointment with sellers to visit properties.  
-- **R14**: Allow sellers to accept or reject an appointment requested by a buyer.
+- **R14**: *Allow sellers to accept or reject an appointment requested by a buyer.*
 
 ## **Could**  
 
@@ -35,5 +35,5 @@ Below are the functionals requirements identified to date, categorized by their 
 
 - **R20**: Implement a property auction system
 
-# Domain Model
+# Domain Model (Missing entities relation multiplicity)
 ![Domain Model](https://github.com/user-attachments/assets/b01e7a42-f377-4fec-a84f-0b26757425ca)
