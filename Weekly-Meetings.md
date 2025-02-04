@@ -19,7 +19,7 @@ Also I helped doing the product vision board with my team
 - I worked on Domain Model and created our repository wiki allowing people to visualize Sprint 1 related content.
  
 **Are you facing any problem or issues?**
-- I'm taking too long to get things done. I'm not wasting time, just making sure everything seems good. 
+- I'm taking too long to get things done. 
 
 **What have you planned for this week?**
-- Receive feedback about Domain Model and working with my teammates to make progress on Deliverable 1
+- Receive feedback about Domain Model and work with my teammates to make progress on Deliverable 1
