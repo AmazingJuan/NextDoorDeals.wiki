@@ -1,8 +1,7 @@
-Weekly #1
-- María Acevedo Suárez
-
-- What work did you complete last week?
-- I worked on Deliverable number 1 on section's 1.1 and 1.2 
+# Weekly 1
+## **María Acevedo Suárez**
+**What work did you complete last week?**
+I worked on Deliverable number 1 on section's 1.1 and 1.2 
 Are you facing any problem or issues? 
 - In terms of the project in this moment I'm not having any problems besides my procrastination :) 
 What have you planned for this week?
