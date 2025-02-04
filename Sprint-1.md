@@ -1,6 +1,5 @@
 # Product Vision Board
 ![NEXTDOORDEALS - VISION BOARD (1)_page-0001](https://github.com/user-attachments/assets/91275e58-cfb5-4eb9-a0ed-dfa9079dd7d2)
-# Weekly 1
 # **Functional Requirements**
 Below are the functionals requirements identified to date, categorized by their priority using the MoSCoW framework.
 
