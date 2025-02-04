@@ -34,3 +34,6 @@ Below are the functionals requirements identified to date, categorized by their 
 ## **Won’t**  
 
 - **R20**: Implement a property auction system
+
+# Domain Model
+![Domain Model](https://github.com/user-attachments/assets/b01e7a42-f377-4fec-a84f-0b26757425ca)
