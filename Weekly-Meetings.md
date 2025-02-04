@@ -16,9 +16,10 @@ Also I helped doing the product vision board with my team
 
 **What work did you complete last week?**
 
-- I worked on Domain Model and created the wiki allowing people to visualize Sprint 1 homeworks. 
+- I worked on Domain Model and created our repository wiki allowing people to visualize Sprint 1 related content.
+ 
 **Are you facing any problem or issues?**
-- In terms of the project in this moment I'm not having any problems besides my procrastination :) 
+- I'm taking too long to get things done. I'm not wasting time, just making sure everything seems good. 
 
 **What have you planned for this week?**
-- I have planned following my progress on the deliverable 1, probably completing two more sections
+- Receive feedback about Domain Model and working with my teammates to make progress on Deliverable 1
