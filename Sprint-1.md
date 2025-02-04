@@ -9,7 +9,7 @@ Below are the functionals requirements identified to date, categorized by their 
 - **R2**: Allow users to filter property searches by socioeconomic status.  
 - **R3**: Allow users to filter property searches by price.  
 - **R4**: Allow users to filter property searches by district.  
-- **R5: Allow users to visualize other people profiles.**  
+- **R5**: Allow users to visualize other people profiles.  
 - **R6**: Enable direct communication between buyers and sellers.
 - **R7**: Allow users to register with a buyer or seller profile.  
 - **R8**: Allow sellers to publish properties with detailed information.  
