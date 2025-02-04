@@ -35,5 +35,5 @@ Below are the functionals requirements identified to date, categorized by their 
 
 - **R20**: Implement a property auction system
 
-# Domain Model (Missing entities relation multiplicity)
-![Domain Model](https://github.com/user-attachments/assets/b01e7a42-f377-4fec-a84f-0b26757425ca)
+# Domain Model
+![Domain Model](https://github.com/user-attachments/assets/e46f8b56-7eb3-40f0-a18d-85a24f02bbc9)
