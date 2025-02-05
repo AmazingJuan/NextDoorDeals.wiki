@@ -23,3 +23,15 @@ Also I helped doing the product vision board with my team
 
 **What have you planned for this week?**
 - Receive feedback about Domain Model and work with my teammates to make progress on Deliverable 1
+
+## **Diego Andrés Gonzalez Graciano**
+
+**What work did you complete last week?**
+
+- I worked on the functions and the requeriments priorization of the project, also I finished the vision board with my team
+ 
+**Are you facing any problem or issues?**
+- I had a problem with the functions and requirements when focusing on the functionality, not on how that functionality will look or be presented. 
+
+**What have you planned for this week?**
+- For this week, I plan to work with my teammates to make progress on Deliverable 1.
