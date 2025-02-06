@@ -3,7 +3,7 @@ Here contributors will answer the following questions in order to measure progre
 - **Are you facing any problem or issues?**<br>
 - **What have you planned for this week?**<br>
 
-# Weekly 1
+# Weekly 2
 
 <details>
   <summary><i>María Acevedo Suárez</i></summary>
