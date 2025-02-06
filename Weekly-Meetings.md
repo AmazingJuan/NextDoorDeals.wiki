@@ -1,7 +1,34 @@
 Here contributors will answer the following questions in order to measure progress and problems during the project.<br>
+
 - **What work did you complete last week?**<br>
 - **Are you facing any problem or issues?**<br>
 - **What have you planned for this week?**<br>
+
+# Weekly 1
+
+<details><summary><i>María Acevedo Suárez</i></summary>
+<ul><li>I helped doing the draft of the product vision board</li>
+<li>Right now there’s no issue so far</li>
+<li>I have planned starting the process of the wiki with all the information</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
+<ul><li>I helped my teammates to get Product Vision Board draft ready.</li>
+<li>I didn't understand 'Needs' section in Product Vision Board</li>
+<li>Receive feedback about Product Vision Board and create a GitHub to store all project files</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
+<ul><li>I helped my teammates to accomplish Product Vision Board homework</li>
+<li>I had problems to write Needs in the Product Vision Board</li>
+<li>I plan to produce 20 requiremientos based on Product Vision Board</li>
+</ul>
+</details>
+
 
 # Weekly 2
 
