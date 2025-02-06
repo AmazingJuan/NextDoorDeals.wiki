@@ -22,6 +22,13 @@ Integration with a database system (e.g., MySQL)
 #### 1.3.1.4 Interfaces with services
 Integration with mapping or location services (such as Google Maps)
 Connection to payment services (e.g., wompi)
+#### 1.3.2 Product Functions
+no idea
+#### 1.3.3 User characteristics
+Our product is intended for the following user groups:
+- **Property Owners and Sellers:** Users who want to list their properties for sale
+- **Homebuyers:** Individuals or families searching for a new home, or investment opportunity
+- **Real Estate Agents and Agencies:** Professionals managing multiple property listings.
 
 
 
