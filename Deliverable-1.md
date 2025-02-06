@@ -18,10 +18,10 @@ Our product runs in the latest version of major web browsers like Chrome, Firefo
 ##### 1.3.1.2 User interfaces
 The product provide many interactive aids to make it easy for the user to interact with the systems. Those aids are menus, buttons, panes and grids.
 #### 1.3.1.3 Software interfaces
-Integration with a database system (e.g., MySQL).
+Integration with a database system (e.g., MySQL)
 #### 1.3.1.4 Interfaces with services
-Integration with mapping or location services (such as Google Maps).
-Connection to payment services (e.g., wompi).
+Integration with mapping or location services (such as Google Maps)
+Connection to payment services (e.g., wompi)
 
 
 
