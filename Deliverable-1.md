@@ -23,7 +23,7 @@ Integration with a database system (e.g., MySQL)
 Integration with mapping or location services (such as Google Maps)
 Connection to payment services (e.g., wompi)
 #### 1.3.2 Product Functions
-no idea
+This product allows users to purchase or sell a property in a comfortable way having a direct communication with either the seller or the buyer
 #### 1.3.3 User characteristics
 Our product is intended for the following user groups:
 - **Property Owners and Sellers:** Users who want to list their properties for sale
