@@ -11,3 +11,17 @@ The website allows users to:
 - Publish real estate properties with their detailed features.
 - Chat between buyers and sellers.
 - Filter properties.
+### 1.3 Product overview
+#### 1.3.1 Product perspective
+##### 1.3.1.1 System interfaces
+Our product runs in the latest version of major web browsers like Chrome, Firefox and Edge.
+##### 1.3.1.2 User interfaces
+The product provide many interactive aids to make it easy for the user to interact with the systems. Those aids are menus, buttons, panes and grids.
+#### 1.3.1.3 Software interfaces
+Integration with a database system (e.g., MySQL).
+#### 1.3.1.4 Interfaces with services
+Integration with mapping or location services (such as Google Maps).
+Connection to payment services (e.g., wompi).
+
+
+
