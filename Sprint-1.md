@@ -3,6 +3,8 @@
 # **Requirements**
 Below are the functionals requirements identified to date, categorized by their priority using the MoSCoW framework.
 
+## Must
+
 - **FR-1:** THE **NDD** system SHALL BE ABLE TO show FROM database
 ALL THE properties that are for sale
 
@@ -15,8 +17,10 @@ choose BETWEEN buyer or seller profile
 - **FR-4:** The **NDD** system SHALL PROVIDE the users WITH THE ABILITY TO 
 publish properties with detailed information
 
-- **FR-5:** THE **NDD** system SHOULD PROVIDE the users
-WITH THE ABILITY TO log in into the site
+- **FR-??:** The **NDD** system SHALL BE ABLE TO show FROM database THE data analytics about site visitiors MONTHLY, WEEKLY AND DIALY.
+## Should
+
+- **FR-5:** THE **NDD** system SHOULD PROVIDE the users WITH THE ABILITY TO log in into the site
 
 - **FR-6:** The system SHOULD PROVIDE the users WITH THE ABILITY to filter THE properties by socioeconomic status.
 
@@ -41,6 +45,10 @@ with sellers to visit properties
 WITH THE ABILITY TO respond AN appointment
 requested by a buyer
 
+- **FR-20:** The system SHOULD PROVIDE the users WITH THE ABILITY TO visit ALL THE other users profile.
+
+## Could
+
 - **FR-14:** The **NDD** system COULD PROVIDE the sellers
 WITH THE ABILITY TO highlight their properties
 trough a premium subscription
@@ -60,9 +68,6 @@ locations on an interactive map
 WITH THE ABILITY TO mark properties as favourites
 
 - **FR-19:** The system COULD PROVIDE the users WITH THE ABILITY TO rate one another.
-
-- **FR-20:** The system SHOULD PROVIDE the users WITH THE ABILITY TO visit ALL THE other users profile.
-
 
 ## **Must**  
 
