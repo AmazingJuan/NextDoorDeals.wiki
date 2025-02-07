@@ -94,5 +94,26 @@ with sellers to visit properties
 WITH THE ABILITY TO respond AN appointment
 requested by a buyer
 
+- **FR-11:** The **NDD** system COULD PROVIDE the sellers
+WITH THE ABILITY TO highlight their properties
+trough a premium subscription
+
+- **FR-12:** The **NDD** system COULD PROVIDE the users 
+WITH THE ABILITY TO purchase a subscription online
+
+- **FR-13:** The **NDD** system  COULD PROVIDE the buyers 
+WITH THE ABILITY TO rate ALL THE properties
+using a review system
+
+- **FR-14:** The **NDD** system COULD PROVIDE the users
+WITH THE ABILITY TO visualize ALL THE properties
+locations on an interactive map
+
+- **FR-15:** The system COULD PROVIDE the users 
+WITH THE ABILITY TO mark properties as favourites
+
+
+
+
 
 
