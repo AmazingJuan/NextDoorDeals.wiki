@@ -60,6 +60,7 @@ Our product is intended for the following user groups:
 - **Homebuyers:** Individuals or families searching for a new home, or investment opportunity
 - **Real Estate Agents and Agencies:** Professionals managing multiple property listings
 ### 1.3.4 Limitations 
+The only limitation is that the application programming interface (API) of the selected map requires a purchase after a one-month free trial; therefore, it may incur additional costs.
 ## 1.4 Definitions 
 ## 2. References
 ## 3. Specific requirements
