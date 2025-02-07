@@ -12,7 +12,8 @@ Below are the functionals requirements identified to date, categorized by their 
 - **R5**: *Allow users to visualize other people profiles.*  
 - **R6**: *Provide buyers and sellers a chat.*
 - **R7**: Allow users to register with a buyer or seller profile.  
-- **R8**: Allow sellers to publish properties with detailed information.  
+- **R8**: Allow sellers to publish properties with detailed information.
+- 
 
 ## **Should**  
 
@@ -27,10 +28,11 @@ Below are the functionals requirements identified to date, categorized by their 
 
 - **R15**: Allow sellers to highlight their properties through a premium subscription.  
 - **R16**: Allow users to pay for subscriptions online.  
-- **R17**: Allow buyers to rate properties using a review system.  
+- **R17**: Allow buyers to rate properties.
+- **R18**: Allow buyers and sellers to rate one another. 
 - **R18**: Allow users to view property locations on an interactive map.  
 - **R19**: Allow users to mark properties as favorites.  
-
+- **R20:** Site visits analytics.
 ## **Won’t**  
 
 - **R20**: Implement a property auction system
