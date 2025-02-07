@@ -125,6 +125,6 @@ WITH THE ABILITY TO mark properties as favourites
 
 - **FR-20:** The system COULD PROVIDE the users WITH THE ABILITY TO rate one another.
 
-
+- **FR-20:** The system SHOULD PROVIDE the users WITH THE ABILITY TO visit ALL THE other users profile.
 
 
