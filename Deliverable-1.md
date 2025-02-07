@@ -4,11 +4,11 @@
 ### 1.1 Purpose
 The purpose of this document is to define the functional and non-functional requirements for NextDoorDeals, a web-based platform for buying and selling properties in Colombia
 ### 1.2 Scope
-This document describes NextDoorDeals, a web-based platform designed for the purchase and sale of properties in Colombia. The platform aims to provide users—including individual buyers, sellers, and real estate agencies—with an intuitive and efficient way to list, search, and connect for property transactions
+This document describes NextDoorDeals. The product aims to provide users—including individual buyers, sellers, and real estate agencies—with an intuitive and efficient way to list, search, and connect for property transactions
 
 The system will include key features such as property listing management, advanced search and filtering options, user authentication, messaging between buyers and sellers, and an intuitive user interface accessible via desktop and mobile devices
 
-NextDoorDeals does not handle financial transactions, legal contract management, or property appraisals directly. Instead, it serves as a digital marketplace that facilitates connections between parties interested in real estate transactions
+NextDoorDeals does not handle property financial transactions, legal contract management, or property appraisals directly. Instead, it serves as a digital marketplace that facilitates connections between parties interested in real estate transactions
 
 The main objective of this platform is to establish a strong presence in the Colombian market by offering a modern and accessible alternative that aligns with current technological and user experience standards
 
@@ -65,7 +65,34 @@ Our product is intended for the following user groups:
 - **FR-1:** THE **NDD** system SHALL BE ABLE TO show FROM database
 ALL THE properties that are for sale
 
-- **FR-2:**
+- **FR-2:** The **NDD** system SHALL PROVIDE <The sellers and the buyers> WITH 
+THE ABILITY TO chat one another
+
+- **FR-3:** The **NDD** system SHALL PROVIDE the users WITH THE ABILITY TO 
+choose BETWEEN buyer or seller profile
+
+- **FR-4:** The **NDD** system SHALL PROVIDE the users WITH THE ABILITY TO 
+publish properties with detailed information
+
+- **FR-5:** THE **NDD** system SHOULD PROVIDE the users
+WITH THE ABILITY TO log in into the site
+
+- **FR-6:** THE **NDD** system SHOULD PROVIDE the users
+WITH THE ABILITY TO register into the site
+
+- **FR-7:** The **NDD** system SHOULD PROVIDE the users
+WITH THE ABILITY TO edit their profile information
+
+- **FR-8:** The **NDD** system SHOULD PROVIDE the sellers
+WITH THE ABILITY TO edit their published properties
+
+- **FR-9:** The **NDD** system SHOULD PROVIDE the buyers
+WITH THE ABILITY TO request an appointment
+with sellers to visit properties
+
+- **FR-10:** The **NDD** system SHOULD PROVIDE The sellers
+WITH THE ABILITY TO respond AN appointment
+requested by a buyer
 
 
 
