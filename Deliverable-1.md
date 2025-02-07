@@ -62,6 +62,7 @@ Our product is intended for the following user groups:
 ### 1.3.4 Limitations 
 The only limitation is that the application programming interface (API) of the selected map requires a purchase after a one-month free trial; therefore, it may incur additional costs.
 ## 1.4 Definitions 
+There is no unknown acronyms or abbreviations shown in the SRS.
 ## 2. References
 ## 3. Specific requirements
 ### 3.1 External interfaces
