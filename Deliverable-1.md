@@ -1,6 +1,6 @@
 # Deliverable 1
 
-## Introduction
+## 1. Introduction
 ### 1.1 Purpose
 The purpose of this document is to present a detailed overview of NextDoorDeals software product. The document will outline functional and non-functional requirements for the development of a website
 ### 1.2 Scope
@@ -58,6 +58,13 @@ Our product is intended for the following user groups:
 - **Property Owners and Sellers:** Users who want to list their properties for sale
 - **Homebuyers:** Individuals or families searching for a new home, or investment opportunity
 - **Real Estate Agents and Agencies:** Professionals managing multiple property listings.
+## 3. Specific requirements
+### 3.1 External interfaces
+### 3.2 Functions
+- **FR-1:** THE **NDD** system SHALL BE ABLE TO show FROM database
+ALL THE properties that are for sale
+
+- **FR-2:**
 
 
 
