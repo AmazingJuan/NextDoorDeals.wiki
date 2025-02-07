@@ -2,36 +2,58 @@
 
 ## Introduction
 ### 1.1 Purpose
-The purpose of this document is to present a detailed overview of NextDoorDeals software product. It will explain how our product work and its main features.
+The purpose of this document is to present a detailed overview of NextDoorDeals software product. The document will outline functional and non-functional requirements for the development of a website
 ### 1.2 Scope
-This document describes NextDoorDeals, a website website designed for the purchase and sale of properties in Colombia. Its main objective is to integrate and establish this solution in the Colombian market, providing users with a modern and accessible alternative that aligns with current needs. 
+This document describes NextDoorDeals, a web-based platform designed for the purchase and sale of properties in Colombia. The platform aims to provide users—including individual buyers, sellers, and real estate agencies—with an intuitive and efficient way to list, search, and connect for property transactions
 
-The website allows users to: 
+The system will include key features such as property listing management, advanced search and filtering options, user authentication, messaging between buyers and sellers, and an intuitive user interface accessible via desktop and mobile devices
 
-- Publish real estate properties with their detailed features.
-- Chat between buyers and sellers.
-- Filter properties.
+NextDoorDeals does not handle financial transactions, legal contract management, or property appraisals directly. Instead, it serves as a digital marketplace that facilitates connections between parties interested in real estate transactions
+
+The main objective of this platform is to establish a strong presence in the Colombian market by offering a modern and accessible alternative that aligns with current technological and user experience standards
+
+The platform will also feature a subscription-based model for sellers, offering premium benefits such as enhanced property visibility, featured listings, and advanced analytics to optimize their sales performance
 ### 1.3 Product overview
-#### 1.3.1 Product perspective
-##### 1.3.1.1 System interfaces
-Our product runs in the latest version of major web browsers like Chrome, Firefox and Edge.
-##### 1.3.1.2 User interfaces
-The product provide many interactive aids to make it easy for the user to interact with the systems. Those aids are menus, buttons, panes and grids.
-#### 1.3.1.3 Software interfaces
-Integration with a database system (e.g., SQLite)
-#### 1.3.1.4 Interfaces with services
-Integration with mapping or location services (such as Google Maps)<br>
-Connection to payment services (e.g., wompi)
-#### 1.3.2 Product Functions
-This product allows users to purchase or sell a property in a comfortable way having a direct communication with either the seller or the buyer.
-This product provides a comfortable and efficient way for users to buy or sell a property, allowing direct communication between buyers and sellers.
+#### 1.3.1.1 System Interfaces
+The platform is accessible through the latest versions of major web browsers, including Google Chrome, Mozilla Firefox, and Microsoft Edge
+#### 1.3.1.2 User Interfaces
+NextDoorDeals provides an intuitive and interactive user interface, incorporating:
 
-With this platform, users can publish real estate properties with all their details, including location, price, features, and photos, ensuring a transparent and informative experience.
+- Menus and navigation bars for easy access to different sections
+- Buttons and action panels to simplify user interactions
+- Grids and lists to display property listings in an organized manner
+#### 1.3.1.3 Software Interfaces
+The system integrates with a relational database (e.g., SQLite)
 
-Additionally, it features an integrated chat that facilitates communication between buyers and sellers, making negotiations smoother and allowing questions to be answered in real time.
+#### 1.3.1.4 Interfaces with Services
+NextDoorDeals connects with various third-party services to extend its functionality, including:
 
-To enhance the search experience, the system offers property filters based on various criteria such as location, price, property type, and other relevant characteristics, helping users find the perfect match for their needs.
-#### 1.3.3 User characteristics
+- Mapping and location services (e.g., Google Maps)
+- Payment processing services (e.g., Wompi)
+- SMTP provider (e.g., SendGrid).
+
+### 1.3.2 Product Functions
+NextDoorDeals provides a range of functionalities designed to facilitate the buying and selling of properties in Colombia. The key functions include:
+
+#### 1.3.2.1 User Management
+- User registration and authentication (buyers, sellers, and agencies)
+- Profile management (update personal information, change password, etc.)
+#### 1.3.2.2 Property Listings
+- Sellers can create, edit, and delete property listings
+- Upload images, videos, and detailed descriptions for each property
+- Property listing may include an interactive map to visualize property location.
+#### 1.3.2.3 Search and Filtering
+- Advanced search based on location, price range, property type, and features
+- Sorting options (e.g., newest listings, price high to low, etc.)
+#### 1.3.2.4 Buyer-Seller Interaction
+- Internal chat system for communication between buyers and sellers
+#### 1.3.2.5 Payment and Subscription Management
+- Integration with payment gateways (e.g., Wompi) for seller subscriptions
+- Subscription renewal and cancellation options
+#### 1.3.2.5 Email Services
+- Account verification emails to confirm user registration
+- Password reset emails for account recovery
+### 1.3.3 User characteristics
 Our product is intended for the following user groups:
 - **Property Owners and Sellers:** Users who want to list their properties for sale
 - **Homebuyers:** Individuals or families searching for a new home, or investment opportunity
