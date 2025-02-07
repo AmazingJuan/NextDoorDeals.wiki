@@ -82,6 +82,12 @@ publish properties with detailed information
 - **FR-5:** THE **NDD** system SHOULD PROVIDE the users
 WITH THE ABILITY TO log in into the site
 
+- **FR-5:** The system SHOULD PROVIDE the users WITH THE ABILITY to filter THE properties by socioeconomic status.
+
+- **FR-5:** The system SHOULD PROVIDE the users WITH THE ABILITY to filter THE properties by district.
+
+- **FR-5:** The system SHOULD PROVIDE the users WITH THE ABILITY to filter THE properties by price.
+
 - **FR-6:** THE **NDD** system SHOULD PROVIDE the users
 WITH THE ABILITY TO register into the site
 
@@ -117,7 +123,7 @@ locations on an interactive map
 - **FR-15:** The system COULD PROVIDE the users 
 WITH THE ABILITY TO mark properties as favourites
 
-
+- **FR-20:** The system COULD PROVIDE the users WITH THE ABILITY TO rate one another.
 
 
 
