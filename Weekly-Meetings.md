@@ -35,7 +35,7 @@ Here contributors will answer the following questions in order to measure progre
 <details>
   <summary><i>María Acevedo Suárez</i></summary>
 <ul><li>I worked on Deliverable number 1 on section's 1.1 and 1.2,
-Also I helped doing the product vision board with my team</li>
+Also I converted the prior requirements made to the template shown in class</li>
 <li>In terms of the project in this moment I'm not having any problems besides my procrastination :) </li>
 <li>I have planned following my progress on the deliverable 1, probably completing two more sections</li>
 </ul>
