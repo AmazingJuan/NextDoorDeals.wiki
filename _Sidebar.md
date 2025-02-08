@@ -1,7 +1,7 @@
 ## Index
 1. [Sprint 1](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-1)
     1. [Product Vision Board](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-1#product-vision-board)
-    2. [Requeriments](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-1#requirements)
+    2. [Requeriments (template done)](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-1#requirements)
         1. [Must](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-1#must)
         1. [Should](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-1#should)
         1. [Could](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-1#could)
