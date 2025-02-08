@@ -69,4 +69,5 @@ WITH THE ABILITY TO mark properties as favourites
 
 - **FR-21:** The system COULD PROVIDE the users WITH THE ABILITY TO rate one another.
 # Domain Model
-![Domain Model](https://github.com/user-attachments/assets/e46f8b56-7eb3-40f0-a18d-85a24f02bbc9)
+![Domain Model](https://github.com/user-attachments/assets/1873d3d9-de4f-4815-be3e-4235343d5b47)
+
