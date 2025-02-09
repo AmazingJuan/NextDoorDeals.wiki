@@ -128,3 +128,13 @@ WITH THE ABILITY TO mark properties as favourites
 - **FR-20:** The system SHOULD PROVIDE the users WITH THE ABILITY TO visit ALL THE other users profile.
 
 
+### 3.3 Usability requirements 
+
+- **1.** Efficiency in property search 
+- **2.** Ease of navegation 
+- **3.** Clear interaction for property viewing 
+- **4.** Ease of scheduling property visits 
+- **5.** Efficient communication between buyer and Seller   
+
+
+
