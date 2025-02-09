@@ -136,7 +136,7 @@ WITH THE ABILITY TO mark properties as favourites
 - **4.** Ease of scheduling property visits 
 - **5.** Efficient communication between buyer and Seller   
 
-### 3.6 ###
+### 3.6 Design constraints
 - Since this is a new solution being developed from scratch, there are currently no limitations.
 
 
