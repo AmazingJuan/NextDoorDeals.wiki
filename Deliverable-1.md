@@ -136,6 +136,14 @@ WITH THE ABILITY TO mark properties as favourites
 - **4.** Ease of scheduling property visits 
 - **5.** Efficient communication between buyer and Seller   
 
+### 3.4 Performance requirements
+
+- **1.** Pages must load under **3 seconds**
+- **2.** Searching and filtering process must be done and displayed in less than **2 seconds** 
+- **3.** The system must confirm a property listing in less than **5 seconds** 
+- **4.** concurrency requirement
+- **5.** scalability requirement
+
 ### 3.6 Design constraints
 - Since this is a new solution being developed from scratch, there are currently no limitations.
 
