@@ -133,11 +133,11 @@ There is no unknown acronyms or abbreviations shown in the SRS.
 
 ### 3.3 Usability requirements 
 
-- **1.** Efficiency in property search 
-- **2.** Ease of navigation 
-- **3.** Clear interaction for property viewing 
-- **4.** Ease of scheduling property visits 
-- **5.** Efficient communication between buyer and Seller   
+- **1.** Efficiency in property search, must not take more than 5 minutes to find favourite options. 
+- **2.** Ease of navigation, must not require any effort.
+- **3.** Clear interaction for property viewing, must show complete information under 3 seconds. 
+- **4.** Ease of scheduling property visits, must not require more than a minute.
+- **5.** Efficient communication between buyer and seller, chat must be available under 2 seconds    
 
 ### 3.4 Performance requirements
 
