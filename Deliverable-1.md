@@ -67,24 +67,19 @@ There is no unknown acronyms or abbreviations shown in the SRS.
 ## 3. Specific requirements
 ### 3.1 External interfaces
 ### 3.2 Functions
-- **FR-1:** THE **NDD** system SHALL BE ABLE TO show FROM database
-ALL THE properties that are for sale
+- **FR-1:** THE **NDD* system **SHALL PROVIDE** users **WITH THE ABILITY TO** view **ALL THE** properties that are for sale **FROM** the database (validation criteria: every property registered in database could be visualized by the user).
 
-- **FR-2:** The **NDD** system SHALL PROVIDE <The sellers and the buyers> WITH 
-THE ABILITY TO chat one another
+- **FR-2:** THE **NDD** system **SHALL PROVIDE** users **WITH THE ABILITY TO** send and receive messages FROM the built-in chat system.
 
-- **FR-3:** The **NDD** system SHALL PROVIDE the users WITH THE ABILITY TO 
-choose BETWEEN buyer or seller profile
+- **FR-3:** The **NDD** system **SHALL PROVIDE THE USERS WITH THE ABILITY TO** choose **BETWEEN** buyer or seller profile during registration.
 
-- **FR-4:** The **NDD** system SHALL PROVIDE the users WITH THE ABILITY TO 
-publish properties with detailed information
+- **FR-4:** The **NDD** system **SHALL PROVIDE the users WITH THE ABILITY TO** publish properties with detailed information
 
-- **FR-5:** THE **NDD** system SHOULD PROVIDE the users
-WITH THE ABILITY TO log in into the site
+- **FR-5:** THE **NDD** system **SHOULD PROVIDE** the users **WITH THE ABILITY TO** log in to the site
 
-- **FR-6:** The system SHOULD PROVIDE the users WITH THE ABILITY to filter THE properties by socioeconomic status.
+- **FR-6:** The **NDD** system **SHOULD PROVIDE** the users **WITH THE ABILITY** to filter **THE** properties by socioeconomic status.
 
-- **FR-7:** The system SHOULD PROVIDE the users WITH THE ABILITY to filter THE properties by district.
+- **FR-7:** The system **SHOULD PROVIDE the users WITH THE ABILITY to filter THE properties by district.
 
 - **FR-8:** The system SHOULD PROVIDE the users WITH THE ABILITY to filter THE properties by price.
 
