@@ -56,3 +56,30 @@ Also I converted the prior requirements made to the template shown in class</li>
 <li>For this week, I plan to work with my teammates to make progress on Deliverable 1</li>
 </ul>
 </details>
+
+# Weekly 3
+
+<details>
+  <summary><i>María Acevedo Suárez</i></summary>
+<ul><li>I worked on Deliverable number 1, completing various sections, almost getting it done</li>
+<li>In this moment I'm  not having any problems so far</li>
+<li>I have planned following my progress on the deliverable 1, getting it done by saturday and start to code the website with my partners</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
+<ul><li>I improved Domain Model entities and attributes and did some modifications on Deliverable 1</li>
+<li>No problems yet. I'm just struggling with Django projects structure</li>
+<li>Start to fulfill  functional requirements based on priorization and completing Deliverable 1</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
+<ul><li></li>
+<li></li>
+<li></li>
+</ul>
+</details>
+
