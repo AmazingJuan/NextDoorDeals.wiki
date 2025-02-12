@@ -11,3 +11,4 @@
 2. [Weekly Meetings](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
     1. [Weekly 1](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-1)
     1. [Weekly 2](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-2)
+    1. [Weekly 3](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-3)
