@@ -151,7 +151,14 @@ There is no unknown acronyms or abbreviations shown in the SRS.
 #### 3.5.1 Data entities and their relationships
 
 <table>
-<th></th>
+<tr>
+<th>Entity</th>
+<th colspan = "20">Attributes</th>
+<th>Relations</th>
+</tr>
+<tr><td>Buyer</td><td>lastName</td><td>dateOfBirth</td><td>profilePicture</td><td>rating</td><td>id</td><td>boughtProperties</td><td>age</td> <td colspan = 200>attribute</td></tr>
+
+
 </table>
 The system will handle the following entities
 
