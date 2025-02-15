@@ -149,6 +149,10 @@ There is no unknown acronyms or abbreviations shown in the SRS.
 
 ### 3.5 Logical database requirements
 #### 3.5.1 Data entities and their relationships
+
+<table>
+<th></th>
+</table>
 The system will handle the following entities
 
 - Buyer(firstName, lastName, dateOfBirth, profilePicture, rating, id, boughtProperties, age, attribute)  
