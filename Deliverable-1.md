@@ -133,19 +133,35 @@ There is no unknown acronyms or abbreviations shown in the SRS.
 
 ### 3.3 Usability requirements 
 
-- **1.** Efficiency in property search, must not take more than 5 minutes to find favourite options. 
-- **2.** Ease of navigation, must not require any effort.
-- **3.** Clear interaction for property viewing, must show complete information under 3 seconds. 
-- **4.** Ease of scheduling property visits, must not require more than a minute.
-- **5.** Efficient communication between buyer and seller, chat must be available under 2 seconds    
+- **UR-1:** Users must be able to access any main section of the site (search, profile, messages, subscriptions) in no more than 3 clicks from the homepage.
+- **UR-2** Property preview must display essential details (price, images, and description).
+- **UR-3** Clear interaction for property viewing, must show complete information under 3 seconds. 
+- **UR-4** The visit scheduling process must be designed in five steps or fewer, with clear labels and guidance at each step.
+- **UR-5** Efficient communication between buyer and seller, chat must be available under 2 seconds. 
 
 ### 3.4 Performance requirements
 
 - **1.** Pages must load under **3 seconds**
 - **2.** Searching and filtering process must be done and displayed in less than **2 seconds** 
 - **3.** The system must confirm a property listing in less than **5 seconds** 
-- **4.** concurrency requirement
-- **5.** scalability requirement
+- **4.** The system must maintain an availability of at least 80%.
+- **5.** The system must be able to handle a 50% increase in traffic
+
+### 3.5 Logical database requirements
+#### 3.5.1 Data entities and their relationships
+The system will handle the following entities
+
+- Buyer(firstName, lastName, dateOfBirth, profilePicture, rating, id, boughtProperties, age, attribute)  
+- Seller(firstName, lastName, dateOfBirth, sellerType, profilePicture, rating, id, listedProperties, soldProperties, age)  
+- Property(name, rooms, photos, propertyType, price, socioeconomicStatus, status)  
+- Appointment(date, status)  
+- Review(buyerID, rating, message)  
+- Subscription(belongsTo, startDate, endDate, isActive)  
+- Address(id, name)  
+- Neighborhood(id, name)
+- City(id, name)  
+- Province(id, name)  
+- Visitor()  
 
 ### 3.6 Design constraints
 - Since this is a new solution being developed from scratch, there are currently no limitations.
