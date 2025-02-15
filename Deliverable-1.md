@@ -154,10 +154,11 @@ There is no unknown acronyms or abbreviations shown in the SRS.
 <tr>
 <th>Entity</th>
 <th colspan = "20">Attributes</th>
-<th colspan = "4">Related with</th>
+<th colspan = "7">Related with</th>
 </tr>
-<tr><td>Buyer</td><td>firstName</td><td>lastName</td><td>dateOfBirth</td><td>profilePicture</td><td>rating</td><td>id</td><td>age</td><td>username</td><td colspan = "11">password</td ><td>Property (buys)<td>Seller (interacts)</td></tr>
-<tr><td>Seller</td><td>firstName</td><td>lastName</td><td>dateOfBirth</td><td>sellerType</td><td>profilePicture</td><td>rating</td><td>id</td><td>age</td><td>username</td><td colspan = "11">password</td ><td>Property (buys)<td>Seller (interacts)</td></tr>
+<tr><td>User</td><td>username</td><td>password</td><td>profilePicture</td><td>rating</td><td>email</td><td>phone</td><td>userType</td><td colspan = "13">registrationTime</td><td>Property (manages, buys, sells)<td>Appointment(asks for, decides over)(interacts)</td><td>PersonUser (could be a)</td><td>BussinessUser (could be a)</td><td>Subscription (adquires)</td><td>User (chats with)</td><td>UserType (posses a)</tr>
+
+<tr><td>PersonUser</td><td>firstName</td><td>lastName</td><td>dni</td><td>dniType</td><td>DoB</td><td>age</td><td>role</td><td colspan = "11">password</td ><td>Property (buys)<td>Seller (interacts)</td></tr>
 
 
 </table>
