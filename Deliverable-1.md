@@ -131,6 +131,7 @@ There is no unknown acronyms or abbreviations shown in the SRS.
 **FR-21:** The **NDD** system COULD PROVIDE users WITH THE ABILITY TO rate and review other users
 - **Validation Criteria:** Users should be able to leave ratings and feedback on other users' profiles, and these should be publicly visible
 
+
 ### 3.3 Usability requirements 
 
 - **UR-1:** Users must be able to access any main section of the site (search, profile, messages, subscriptions) in no more than 3 clicks from the homepage.
@@ -208,6 +209,6 @@ falta listar las entidades y sus descripciones
 - **LDR:** The database shall store user ratings and property reviews permanently
 
 ### 3.6 Design constraints
-- Since this is a new solution being developed from scratch, there are currently no limitations.
+- **DC:** The system shall comply with **Colombian Law 1581 of 2012 (Habeas Data Law)** regarding personal data protection, ensuring users can request data deletion or modification
 
 
