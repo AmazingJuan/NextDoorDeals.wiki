@@ -149,7 +149,9 @@ There is no unknown acronyms or abbreviations shown in the SRS.
 
 ### 3.5 Logical database requirements
 #### 3.5.1 Data entities and their relationships
-Here, you will find the database entities and their relationships. It is important to note that the relationships are presented in a unidirectional manner. This means that if there is a relationship from Property to Address, the corresponding relationship from Address to Property will not be listed in the following table.
+Here, you will find the database entities and their relationships. It is important to note that the relationships are presented in a unidirectional manner. This means that if there is a relationship from Property to Address, the corresponding relationship from Address to Property will not be listed in the following table
+
+We consider this table as a complete set of requirements. If an attribute is marked as text, it explicitly means that it is required to be a string and so on
 <table>
 <tr>
 <th>Entity</th>
@@ -175,6 +177,35 @@ Here, you will find the database entities and their relationships. It is importa
 </table>
 
 falta listar las entidades y sus descripciones
+
+#### 3.5.2 Frequency of use requirements
+
+- **LDR:** The User entity data shall be accessed and updated whenever a user logs in or registers 
+- **LDR:** The PersonUser or BusinessUser entity data shall be updated upon user registration, depending on the user type  
+- **LDR:** The Appointments entity data shall be updated whenever a user requests, accepts, or declines an appointment 
+- **LDR:** The PropertyType entity data shall be accessed once when a user starts creating a new property
+- **LDR:** The UserType and Role entity data shall be accessed once when a user registers to determine their account type
+- **LDR:** The Property entity data shall be updated whenever a user posts a new property listing
+
+#### 3.5.3 Accessing capabilities requirements
+
+- **LDR:** The User entity data shall only be accessed by the authenticated user associated with the record. No other user, including buyers and sellers, shall have permission to update another user's personal data, except for administrators
+- **LDR:** The Property entity data shall only be modified or deleted by the property owner. Unauthorized users, including other sellers, shall be restricted from making any changes
+- **LDR:** The Appointments entity data shall be restricted to the users involved in the appointment. No external users shall be able to view, modify, or cancel an appointment in which they are not a participant
+- **LDR:** The UserType and Role entity data shall only be accessed by the authentication system during register. Manual modifications by any person shall not be allowed
+- **LDR:** The Subscription entity data shall only be accessible by the seller who owns the subscription and administrators. Sellers shall be able to alter subscription status manually (cancelling it)
+
+#### 3.5.4 Integrity requirements
+
+- **LDR:** The system shall ensure that each property has a unique identifier and cannot be duplicated.  
+- **LDR:** The system shall ensure that property prices shall be greater than zero before being stored.   
+- **LDR:** The system should verify that an appointment cannot be scheduled if the selected time slot is already booked by another user
+- **LDR:** The system shall ensure that the socioeconomic status of a property is a value between 1 and 6 when creating a new listing
+
+#### 3.5.5 Data retention requirements
+
+- **LDR:** The database shall store users account data indefinitely
+- **LDR:** The database shall store user ratings and property reviews permanently
 
 ### 3.6 Design constraints
 - Since this is a new solution being developed from scratch, there are currently no limitations.
