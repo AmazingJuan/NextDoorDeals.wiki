@@ -71,6 +71,179 @@ The only limitation is that the application programming interface (API) of the s
 ## 2. References
 ## 3. Specific requirements
 ### 3.1 External interfaces
+  <table>
+    <tr>
+      <th>Attribute</th>
+      <th>Details</th>
+    </tr>
+    <tr>
+      <td><strong>Name of item</strong></td>
+      <td>Google Maps API</td>
+    </tr>
+    <tr>
+      <td><strong>Description of purpose</strong></td>
+      <td>Display property locations on an interactive map within the platform.</td>
+    </tr>
+    <tr>
+      <td><strong>Source of input/destination of output</strong></td>
+      <td>
+        <strong>Input:</strong> Address and coordinates from our property model.<br>
+        <strong>Output:</strong> An embedded map widget on the property detail page.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Valid range, accuracy, and/or tolerance</strong></td>
+      <td>Coordinates must be within Colombia, with an approximate accuracy of ±10 meters.</td>
+    </tr>
+    <tr>
+      <td><strong>Units of measure</strong></td>
+      <td>Coordinates in decimal degrees; distances in meters.</td>
+    </tr>
+    <tr>
+      <td><strong>Timing</strong></td>
+      <td>The map is loaded when the property page is requested.</td>
+    </tr>
+    <tr>
+      <td><strong>Relationships to other inputs/outputs</strong></td>
+      <td>Uses data from the <em>Property</em> model.</td>
+    </tr>
+    <tr>
+      <td><strong>Screen formats/organization</strong></td>
+      <td>Displayed as a widget on the property detail page.</td>
+    </tr>
+    <tr>
+      <td><strong>Window formats/organization</strong></td>
+      <td>Adapts to mobile view, either in a modal or a responsive section.</td>
+    </tr>
+    <tr>
+      <td><strong>Data formats</strong></td>
+      <td>Data exchanged in JSON (handled by Django views).</td>
+    </tr>
+    <tr>
+      <td><strong>Command formats</strong></td>
+      <td>Basic HTTP requests made by Django to retrieve data.</td>
+    </tr>
+    <tr>
+      <td><strong>End messages</strong></td>
+      <td>HTTP status codes (e.g., 200 OK for success).</td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th>Attribute</th>
+      <th>Details</th>
+    </tr>
+    <tr>
+      <td><strong>Name of item</strong></td>
+      <td>Wompi Payment Gateway</td>
+    </tr>
+    <tr>
+      <td><strong>Description of purpose</strong></td>
+      <td>Process payments for seller subscriptions.</td>
+    </tr>
+    <tr>
+      <td><strong>Source of input/destination of output</strong></td>
+      <td>
+        <strong>Input:</strong> Payment form data entered by the seller.<br>
+        <strong>Output:</strong> Payment confirmation and update of subscription status.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Valid range, accuracy, and/or tolerance</strong></td>
+      <td>Transaction amounts must be greater than zero.</td>
+    </tr>
+    <tr>
+      <td><strong>Units of measure</strong></td>
+      <td>Currency in Colombian Pesos (COP).</td>
+    </tr>
+    <tr>
+      <td><strong>Timing</strong></td>
+      <td>The payment process occurs during the seller's subscription flow.</td>
+    </tr>
+    <tr>
+      <td><strong>Relationships to other inputs/outputs</strong></td>
+      <td>Linked to the <em>Subscription</em> model in our Django app.</td>
+    </tr>
+    <tr>
+      <td><strong>Screen formats/organization</strong></td>
+      <td>Payment form embedded in the website, or via a redirection to a secure page.</td>
+    </tr>
+    <tr>
+      <td><strong>Window formats/organization</strong></td>
+      <td>Can be shown in a modal window or as a dedicated page.</td>
+    </tr>
+    <tr>
+      <td><strong>Data formats</strong></td>
+      <td>Data exchanged in JSON format using Django views and forms.</td>
+    </tr>
+    <tr>
+      <td><strong>Command formats</strong></td>
+      <td>Simple HTTP POST requests from a Django form submission.</td>
+    </tr>
+    <tr>
+      <td><strong>End messages</strong></td>
+      <td>HTTP status codes and messages returned to the Django view (e.g., success message on payment confirmation).</td>
+    </tr>
+  </table>
+  <table>
+    <tr>
+      <th>Attribute</th>
+      <th>Details</th>
+    </tr>
+    <tr>
+      <td><strong>Name of item</strong></td>
+      <td>SendGrid SMTP Service</td>
+    </tr>
+    <tr>
+      <td><strong>Description of purpose</strong></td>
+      <td>Send emails for account verification, password resets, and notifications.</td>
+    </tr>
+    <tr>
+      <td><strong>Source of input/destination of output</strong></td>
+      <td>
+        <strong>Input:</strong> User details and email content from our Django application.<br>
+        <strong>Output:</strong> Emails sent to end users.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Valid range, accuracy, and/or tolerance</strong></td>
+      <td>Emails must be formatted correctly (HTML or plain text).</td>
+    </tr>
+    <tr>
+      <td><strong>Units of measure</strong></td>
+      <td>N/A (measured by the number of emails sent and response time).</td>
+    </tr>
+    <tr>
+      <td><strong>Timing</strong></td>
+      <td>The email is sent as soon as the user action triggers it (e.g., registration or password reset request).</td>
+    </tr>
+    <tr>
+      <td><strong>Relationships to other inputs/outputs</strong></td>
+      <td>Works with the <em>User</em> model to retrieve email addresses and other relevant data.</td>
+    </tr>
+    <tr>
+      <td><strong>Screen formats/organization</strong></td>
+      <td>Email content is designed to be clear, but it is not directly displayed on a web page.</td>
+    </tr>
+    <tr>
+      <td><strong>Window formats/organization</strong></td>
+      <td>Not applicable, as the email sending process happens in the background.</td>
+    </tr>
+    <tr>
+      <td><strong>Data formats</strong></td>
+      <td>Emails are formatted as MIME messages (HTML or plain text).</td>
+    </tr>
+    <tr>
+      <td><strong>Command formats</strong></td>
+      <td>Uses simple SMTP commands triggered by Django’s email functions.</td>
+    </tr>
+    <tr>
+      <td><strong>End messages</strong></td>
+      <td>Confirmation via SMTP response codes (e.g., 250 OK).</td>
+    </tr>
+  </table>
+
 ### 3.2 Functions
 
 **FR-1:** The **NDD** system SHALL BE ABLE TO retrieve FROM the database and display ALL THE properties that are listed for sale
