@@ -349,29 +349,144 @@ The only limitation is that the application programming interface (API) of the s
 Here, you will find the database entities and their relationships. It is important to note that the relationships are presented in a unidirectional manner. This means that if there is a relationship from Property to Address, the corresponding relationship from Address to Property will not be listed in the following table
 
 We consider this table as a complete set of requirements. If an attribute is marked as text, it explicitly means that it is required to be a string and so on
-<table>
+
+
+<table border="1">
 <tr>
 <th>Entity</th>
-<th colspan = "20">Attributes</th>
-<th colspan = "7">Related with</th>
+<th>Attributes</th>
+<th>Type</th>
+<th>Related with</th>
 </tr>
-<tr><td>User</td><td>uid</td><td>username</td><td>password</td><td>profilePicture</td><td>rating</td><td>email</td><td>phone</td><td>userType</td><td colspan = "12">registrationTime</td><td>Property (manages, buys, sells)<td>Appointment(asks for, decides over)(interacts)</td><td>PersonUser (could be a)</td><td>BussinessUser (could be a)</td><td>Subscription (adquires)</td><td>User (chats with)</td><td>UserType (posses a)</td></tr>
-<tr><td>PersonUser</td><td>uid</td><td>firstName</td><td>lastName</td><td>dni</td><td>dniType</td><td>DoB</td><td>age</td><td colspan = "13">role</td><td colspan = "7">Role (posses a)</td></tr>
-<tr><td>BusinessUser</td><td>uid</td><td>name</td><td>nit</td><td colspan = "17">role</td><td colspan = "7">Role (posses a)</td></tr>
-<tr><td>Subscription</td><td>belongsTo</td><td>startDate</td><td>endDate</td><td colspan = "17">isActive</td><td colspan = "8"></td></tr>
-<tr><td>Role</td><td>id</td><td = colspan = "19">name</td><td colspan = "7"></td></tr>
-<tr><td>Property</td><td>id</td><td>title</td><td>description</td><td>rooms</td><td>photos</td><td>propertyType</td><td>price</td><td>socioeconomicStatus</td><td>status</td><td colspan = "11">antiquity</td><td>PropertyType (posses)</td><td>Address (located at an)</td><td>Review (gets)</td><td colspan = "4" >PStatusType (poses)</td></tr>
-<tr><td>PropertyType</td><td>id</td><td = colspan = "19">name</td><td colspan = "7"></td></tr>
-<tr><td>AStatusType</td><td>id</td><td = colspan = "19">name</td><td colspan = "7"></td></tr>
-<tr><td>PStatusType</td><td>id</td><td = colspan = "19">name</td><td colspan = "7"></td></tr>
-<tr><td>UserType</td><td>id</td><td = colspan = "19">name</td><td colspan = "7"></td></tr>
-<tr><td>Appointment</td><td>pID</td><td>rID</td><td>date</td><td = colspan = "17">status</td><td colspan = "7">AStatusType (posses)</td></tr>
-<tr><td>Review</td><td>reviewid</td><td>uid</td><td>rating</td><td = colspan = "17">message</td><td colspan = "7"></td></tr>
-<tr><td>Address</td><td>id</td><td = colspan = "19">name</td><td colspan = "7">Neighborhood (belongs to a)</td></tr>
-<tr><td>Neighborhood</td><td>id</td><td = colspan = "19">name</td><td colspan = "7">City (belongs to a)</td></tr>
-<tr><td>City</td><td>id</td><td = colspan = "19">name</td><td colspan = "7">Province (belongs to a)</td></tr>
-<tr><td>Province</td><td>id</td><td = colspan = "19">name</td><td colspan = "7"></td></tr>
+
+<tr>
+<td>User</td>
+<td>uid, username, password, profilePicture, rating, email, phone, userType, registrationTime</td>
+<td>int, string, string, string, float, string, string, int, datetime</td>
+<td>Property (manages, buys, sells), Appointment (asks for, decides over, interacts), PersonUser (could be a), BusinessUser (could be a), Subscription (acquires), User (chats with), UserType (possesses a)</td>
+</tr>
+
+<tr>
+<td>PersonUser</td>
+<td>uid, firstName, lastName, dni, dniType, DoB, age, role</td>
+<td>int, string, string, string, string, date, int, int</td>
+<td>Role (possesses a)</td>
+</tr>
+
+<tr>
+<td>BusinessUser</td>
+<td>uid, businessName, rut, role</td>
+<td>int, string, string, int</td>
+<td>Role (possesses a)</td>
+</tr>
+
+<tr>
+<td>Subscription</td>
+<td>belongsTo, startDate, endDate, isActive</td>
+<td>int, date, date, boolean</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Role</td>
+<td>id, name</td>
+<td>int, string</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Property</td>
+<td>id, name, rooms, photos, propertyType, price, socioeconomicStatus, status, antiquity</td>
+<td>int, string, int, string[], string, float, int, string, int</td>
+<td>PropertyType (possesses), Address (located at), Review (gets), PStatusType (possesses)</td>
+</tr>
+
+<tr>
+<td>PropertyType</td>
+<td>id, name</td>
+<td>int, string</td>
+<td></td>
+</tr>
+
+<tr>
+<td>PStatusType</td>
+<td>id, name</td>
+<td>int, string</td>
+<td></td>
+</tr>
+
+<tr>
+<td>UserType</td>
+<td>id, name</td>
+<td>int, string</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Appointment</td>
+<td>id, date, status</td>
+<td>int, datetime, string</td>
+<td>AStatusType (possesses)</td>
+</tr>
+
+<tr>
+<td>AStatusType</td>
+<td>id, name</td>
+<td>int, string</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Review</td>
+<td>id, buyerID, rating, message</td>
+<td>int, int, float, string</td>
+<td>User (issues a)</td>
+</tr>
+
+<tr>
+<td>Address</td>
+<td>id, roadType, road, roadPrefix, crossingPrefix, roadCardinality, crossingCardinality, plateNumber, neighID</td>
+<td>int, string, string, string, string, string, string, string, int</td>
+<td>Neighborhood (belongs to)</td>
+</tr>
+
+<tr>
+<td>Neighborhood</td>
+<td>id, name, district, cityID</td>
+<td>int, string, string, int</td>
+<td>City (belongs to)</td>
+</tr>
+
+<tr>
+<td>City</td>
+<td>id, name, provinceID</td>
+<td>int, string, int</td>
+<td>Province (belongs to)</td>
+</tr>
+
+<tr>
+<td>Province</td>
+<td>id, name</td>
+<td>int, string</td>
+<td></td>
+</tr>
+
+<tr>
+<td>RoadType</td>
+<td>id, road</td>
+<td>int, string</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Cardinality</td>
+<td>id, name</td>
+<td>int, string</td>
+<td></td>
+</tr>
+
 </table>
+
 
 falta listar las entidades y sus descripciones
 
