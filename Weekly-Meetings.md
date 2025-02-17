@@ -52,7 +52,7 @@ Also I converted the prior requirements made to the template shown in class</li>
 <details>
   <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
 <ul><li>I worked on the functions and the requirements priorization of the project, also I finished the vision board with my team</li>
-<li>I had a problem with the functions and requirements when focusing on the functionality, not on how that functionality will look or be presented. I also had many difficulties completing this weekly meeting since it took me three days to be able to meet with my teammates</li>
+<li>I had a problem with the functions and requirements when focusing on the functionality, not on how that functionality will look or be presented.</li>
 <li>For this week, I plan to work with my teammates to make progress on Deliverable 1</li>
 </ul>
 </details>
