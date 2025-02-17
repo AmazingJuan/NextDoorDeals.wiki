@@ -309,7 +309,7 @@ The only limitation is that the application programming interface (API) of the s
 **FR-15:** The **NDD** system SHOULD PROVIDE users WITH THE ABILITY TO visit the profiles of other users
 - **Validation Criteria:** Users should be able to access and view public profile details of other users
 
-**FR-16:** The **NDD** system COULD PROVIDE sellers WITH THE ABILITY TO highlight their properties through a premium subscription
+**FR-16:** IF a seller subscribes to a premium plan, THEN the NDD system COULD PROVIDE the seller WITH THE ABILITY TO highlight their properties.
 - **Validation Criteria:** Premium listings should be visually distinct and appear higher in search results when the seller opts for a subscription
 
 **FR-17:** The **NDD** system COULD PROVIDE sellers WITH THE ABILITY TO purchase a subscription online
