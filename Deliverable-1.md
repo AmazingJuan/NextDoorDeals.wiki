@@ -63,12 +63,30 @@ Our product is intended for the following user groups:
 The only limitation is that the application programming interface (API) of the selected map requires a purchase after a one-month free trial; therefore, it may incur additional costs.
 ## 1.4 Definitions 
 - **NDD**: Abbreviation for NextDoorDeals, the name of the platform
-- **Socioeconomic Status**: A Colombian classification system (1–6) that categorizes residential areas based on income and infrastructure. 
-- **NIT**: Tax Identification Number, mandatory for users of type **BusinessUser**.  
-- **SMTP**: Simple Mail Transfer Protocol, used for sending emails (e.g., via SendGrid).
-- **SQLite**: A lightweight, embedded relational database management system.  
-- **DNI**: National Identification Document (for **PersonUser**).  
+- **Socioeconomic Status**: A Colombian classification system (1–6) that categorizes residential areas based on income and infrastructure 
+- **NIT**: Tax Identification Number, mandatory for users of type **BusinessUser** 
+- **SMTP**: Simple Mail Transfer Protocol, used for sending emails (e.g., via SendGrid)
+- **SQLite**: A lightweight, embedded relational database management system  
+- **DNI**: National Identification Document (for **PersonUser**)  
 ## 2. References
+
+### 2.1 Interfaces Supporting Data
+**Google Maps API**:  
+- Pricing: [$200/month post-trial](https://cloud.google.com/maps-platform/pricing) (50k map loads) 
+- Integration: See *Interfaces with Services (Section 1.3.1.4)*
+
+**Wompi Payment Gateway**:  
+- Compliance: Adheres to Colombian financial regulations (refer to *Payment and Subscription Management, Section 1.3.2.5*) 
+
+**SendGrid SMTP**:  
+- Email Service: [$15/month for 10k emails](https://sendgrid.com/pricing/) (used for account verification, Section 1.3.2.5)  
+
+**Formal References**:  
+- [Colombian Law 1581 (2012)](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981)  
+- [Django Documentation](https://docs.djangoproject.com/en/5.1/)
+- Google Maps Documentation](https://developers.google.com/maps/documentation) 
+- [SendGrid Documentation](https://www.twilio.com/docs/sendgrid)
+
 ## 3. Specific requirements
 ### 3.1 External interfaces
   <table>
