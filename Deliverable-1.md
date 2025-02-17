@@ -276,8 +276,8 @@ The only limitation is that the application programming interface (API) of the s
 **FR-4:** The **NDD** system SHALL PROVIDE sellers WITH THE ABILITY TO publish property listings with detailed information
 - **Validation Criteria:** Upon submission, the system must store the property's details as a database entry, ensuring it is retrievable via queries
 
-**FR-5:** The **NDD** system SHALL PROVIDE sellers WITH THE ABILITY TO access analytics on property visits categorized by DAILY, WEEKLY, and MONTHLY metrics
-- **Validation Criteria:** Sellers must be able to view a dashboard displaying the number of visits to their property listings with filtering options for different timeframes
+**FR-5:** The **NDD** system SHALL PROVIDE sellers WITH THE ABILITY TO access analytics on web application visits categorized by DAILY, WEEKLY, and MONTHLY metrics
+- **Validation Criteria:** Sellers must be able to view a dashboard displaying the number of visits the web application had with filtering options for different timeframes
 
 **FR-6:** IF a registered user wants to access the system, THEN the NDD system SHOULD PROVIDE the user WITH THE ABILITY TO log in.
 - **Validation Criteria:** Users should be able to authenticate using valid credentials, and invalid credentials should prevent access
@@ -327,6 +327,7 @@ The only limitation is that the application programming interface (API) of the s
 **FR-21:** The **NDD** system COULD PROVIDE users WITH THE ABILITY TO rate and review other users
 - **Validation Criteria:** Users should be able to leave ratings and feedback on other users' profiles, and these should be publicly visible
 
+**FR-22:** The **NDD** system SHOULD BE ABLE TO send 
 
 ### 3.3 Usability requirements 
 
@@ -551,4 +552,5 @@ We consider this table as a complete set of requirements. If an attribute is mar
 ### 3.6 Design constraints
 - **DC:** The system shall comply with **Colombian Law 1581 of 2012 (Habeas Data Law)** regarding personal data protection, ensuring users can request data deletion or modification
 
-
+## Video
+[Click here to see our video](https://youtu.be/p5h5r31wX7g)
