@@ -270,7 +270,7 @@ The only limitation is that the application programming interface (API) of the s
 **FR-2:** The **NDD** system SHALL PROVIDE sellers and buyers WITH THE ABILITY TO chat with one another
 - **Validation Criteria:** Users must be able to send and receive messages in a real-time chat interface, with message delivery confirmation
 
-**FR-3:** The **NDD** system SHALL PROVIDE users WITH THE ABILITY TO choose BETWEEN a buyer or seller profile at registration
+**FR-3:** IF a user registers a new account, THEN the NDD system SHALL PROVIDE the user WITH THE ABILITY TO choose BETWEEN a buyer or seller profile.
 - **Validation Criteria:** Users must successfully select a role (buyer/seller) during account creation and be assigned corresponding permissions
 
 **FR-4:** The **NDD** system SHALL PROVIDE sellers WITH THE ABILITY TO publish property listings with detailed information
