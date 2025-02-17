@@ -279,7 +279,7 @@ The only limitation is that the application programming interface (API) of the s
 **FR-5:** The **NDD** system SHALL PROVIDE sellers WITH THE ABILITY TO access analytics on property visits categorized by DAILY, WEEKLY, and MONTHLY metrics
 - **Validation Criteria:** Sellers must be able to view a dashboard displaying the number of visits to their property listings with filtering options for different timeframes
 
-**FR-6:** The **NDD** system SHOULD PROVIDE users WITH THE ABILITY TO log in to the site
+**FR-6:** IF a registered user wants to access the system, THEN the NDD system SHOULD PROVIDE the user WITH THE ABILITY TO log in.
 - **Validation Criteria:** Users should be able to authenticate using valid credentials, and invalid credentials should prevent access
 
 **FR-7:** The **NDD** system SHOULD PROVIDE users WITH THE ABILITY TO filter properties by socioeconomic status
