@@ -561,5 +561,5 @@ We consider this table as a complete set of requirements. If an attribute is mar
 ### 3.6 Design constraints
 - **DC:** The system shall comply with **Colombian Law 1581 of 2012 (Habeas Data Law)** regarding personal data protection, ensuring users can request data deletion or modification
 
-## Video
+## 4. Video
 [Click here to see our video](https://youtu.be/p5h5r31wX7g)
