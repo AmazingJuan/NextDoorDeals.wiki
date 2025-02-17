@@ -366,28 +366,28 @@ We consider this table as a complete set of requirements. If an attribute is mar
 <tr>
 <td>User</td>
 <td>username, password, profilePicture, rating, email, phone, userType, registrationTime</td>
-<td>string, string, image ,float, string, string, string, datetime</td>
-<td>Property (manages, buys, sells), Appointment (asks for, decides over, interacts), PersonUser (could be a), BusinessUser (could be a), Subscription (acquires), User (chats with), UserType (possesses a)</td>
+<td>string, string, image ,float, string, string, string, timestamp</td>
+<td>Property (manages, buys, sells), Appointment (asks for, decides over, interacts), PersonUser (could be a), BusinessUser (could be a), Subscription (acquires), User (chats with, rates), UserType (possesses a)</td>
 </tr>
 
 <tr>
 <td>PersonUser</td>
 <td>firstName, lastName, dni, dniType, DoB, age, role</td>
-<td>string, string, string, string, date, int, string</td>
+<td>string, string, string, string, timestamp, int, int</td>
 <td>Role (possesses a)</td>
 </tr>
 
 <tr>
 <td>BusinessUser</td>
-<td>businessName, rut, role</td>
-<td>string, string, string</td>
+<td>businessName, nit, role</td>
+<td>string, string, int</td>
 <td>Role (possesses a)</td>
 </tr>
 
 <tr>
 <td>Subscription</td>
 <td>belongsTo, startDate, endDate, isActive</td>
-<td>string, date, date, boolean</td>
+<td>int, timestamp, timestamp, boolean</td>
 <td></td>
 </tr>
 
@@ -400,8 +400,8 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 <tr>
 <td>Property</td>
-<td>name, rooms, photos, propertyType, price, socioeconomicStatus, status, antiquity</td>
-<td>string, int, image, string, float, int, string, int</td>
+<td>id, name, rooms, photos, propertyType, price, socioeconomicStatus, status, antiquity</td>
+<td>int, string, int, images, int, float, int, int, int</td>
 <td>PropertyType (possesses), Address (located at), Review (gets), PStatusType (possesses)</td>
 </tr>
 
@@ -428,8 +428,8 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 <tr>
 <td>Appointment</td>
-<td>date, status</td>
-<td>datetime, string</td>
+<td>pID, rID, date, status</td>
+<td>int, int, datetime, int</td>
 <td>AStatusType (possesses)</td>
 </tr>
 
@@ -442,28 +442,35 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 <tr>
 <td>Review</td>
-<td>buyerID, rating, message</td>
-<td>int, float, string</td>
-<td>User (issues a)</td>
+<td>reviewid, pID, uid, rating, message</td>
+<td>int, int, int, float, string</td>
+<td></td>
 </tr>
 
 <tr>
 <td>Address</td>
 <td>id, roadType, road, roadPrefix, crossingPrefix, roadCardinality, crossingCardinality, plateNumber, neighID</td>
-<td>int, string, string, string, string, string, string, string, int</td>
+<td>int, int, string, string, string, int, int, string, int</td>
 <td>Neighborhood (belongs to)</td>
 </tr>
 
 <tr>
 <td>Neighborhood</td>
-<td>id, name, district, cityID</td>
-<td>int, string, string, int</td>
+<td>id, name, dID</td>
+<td>int, string, int</td>
+<td>District(belongs to)</td>
+</tr>
+
+<tr>
+<td>District</td>
+<td>id, name, cityID</td>
+<td>int, string, int</td>
 <td>City (belongs to)</td>
 </tr>
 
 <tr>
 <td>City</td>
-<td>id, name, provinceID</td>
+<td>id, name, provinID</td>
 <td>int, string, int</td>
 <td>Province (belongs to)</td>
 </tr>
@@ -506,6 +513,7 @@ We consider this table as a complete set of requirements. If an attribute is mar
 - **Review**: A user's feedback and rating about a property.
 - **Address**: Specifies the location of a property.
 - **Neighborhood**: Groups zones within a specific local area.
+- **District**: Represents a city localities.
 - **City**: Defines where in the globe the property is in.
 - **Province**: Defines where in the globe the property is in.
 - **RoadType**: Defines different classifications of streets and avenues.
