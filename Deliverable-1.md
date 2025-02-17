@@ -347,7 +347,7 @@ The only limitation is that the application programming interface (API) of the s
 ### 3.5 Logical database requirements
 In this domain model you'll find all relations with their corresponding multiplicity
 
-![Domain Model](https://github.com/user-attachments/assets/17a47746-6ead-48d5-8446-592bb88e7917)
+![Domain Model](https://github.com/user-attachments/assets/965194d8-ca49-4656-bed9-44cbc0dd3c12)
 
 #### 3.5.1 Data entities and their relationships
 Here, you will find the database entities and their relationships. It is important to note that the relationships are presented in a unidirectional manner. This means that if there is a relationship from Property to Address, the corresponding relationship from Address to Property will not be listed in the following table
