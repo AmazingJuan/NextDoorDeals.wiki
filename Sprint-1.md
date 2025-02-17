@@ -77,5 +77,5 @@ Below are the functionals requirements identified to date, categorized by their 
 - **FR-22:** The **NDD** system COULD PROVIDE users WITH THE ABILITY TO place bids on properties through an auction system
 
 # Domain Model
-![Domain Model](https://github.com/user-attachments/assets/8abd3dd1-0182-4a93-9977-4c8046502170)
+![Domain Model](https://github.com/user-attachments/assets/974aa665-bd49-410e-9bc1-0956c6fc5e17)
 
