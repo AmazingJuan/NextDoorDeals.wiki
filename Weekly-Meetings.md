@@ -79,7 +79,7 @@ Also I converted the prior requirements made to the template shown in class</li>
   <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
 <ul><li>I recorded the requirements in the project Backlog in addition to helping with sections of Deliverable 1 such as the logical database requirements.</li>
 <li>I had no major problems this week.</li>
-<li>For the week I plan to continue with the functional requirements defined in sprint 1 for the project and meet with my colleagues to prepare the first presentation</li>
+<li>I plan to continue with the functional requirements defined in sprint 1 for the project and meet with my colleagues to prepare the first presentation</li>
 </ul>
 </details>
 
