@@ -328,8 +328,10 @@ The only limitation is that the application programming interface (API) of the s
 - **Validation Criteria:** Users should be able to leave ratings and feedback on other users' profiles, and these should be publicly visible
 
 **FR-22:** The **NDD** system SHOULD BE ABLE TO send FROM SendGrid SMPT THE user email confirmation
+- **Validation Criteria:** The user should receive an email to confirm their email in their email inbox.
 
 **FR-23:** The **NDD** system SHOULD BE ABLE TO send FROM SendGrid SMPT THE user password change email
+- **Validation Criteria:** The user should receive an email to change their password in their email inbox.
 
 ### 3.3 Usability requirements 
 
@@ -350,7 +352,7 @@ The only limitation is that the application programming interface (API) of the s
 ### 3.5 Logical database requirements
 In this domain model you'll find all relations with their corresponding multiplicity
 
-![Domain Model](https://github.com/user-attachments/assets/974aa665-bd49-410e-9bc1-0956c6fc5e17)
+![Domain Model](https://github.com/user-attachments/assets/7a67fefe-f466-4ed7-8107-8cd861513aca)
 
 #### 3.5.1 Data entities and their relationships
 Here, you will find the database entities and their relationships. It is important to note that the relationships are presented in a unidirectional manner. This means that if there is a relationship from Property to Address, the corresponding relationship from Address to Property will not be listed in the following table
@@ -368,8 +370,8 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 <tr>
 <td>User</td>
-<td>username, password, profilePicture, rating, email, phone, userType, registrationTime</td>
-<td>string, string, image ,float, string, string, string, timestamp</td>
+<td>username, password, profilePicture, rating, email, phone, userType, registrationTime, emailConfirmed</td>
+<td>string, string, image ,float, string, string, string, timestamp, boolean</td>
 <td>Property (manages, buys, sells), Appointment (asks for, decides over, interacts), PersonUser (could be a), BusinessUser (could be a), Subscription (acquires), User (chats with, rates), UserType (possesses a)</td>
 </tr>
 
@@ -502,25 +504,25 @@ We consider this table as a complete set of requirements. If an attribute is mar
 </table>
 
 
-- **User**: Represents who interacts with properties, appointments, and other users.
-- **PersonUser**: A regular user with personal identity information.
-- **BusinessUser**: A company-associated user with business-related details.
-- **Subscription**: Tracks a user's active membership in the platform.
-- **Role**: Defines the permissions and accessibility of a user, either buyer or seller. 
+- **User**: Represents who interacts with properties, appointments, and other users
+- **PersonUser**: A regular user with personal identity information
+- **BusinessUser**: A company-associated user with business-related details
+- **Subscription**: Tracks a user's active membership in the platform
+- **Role**: Defines the permissions and accessibility of a user, either buyer or seller
 - **UserType**: Categorizes users based on their function in the system, either person user or bussiness user
-- **Property**: Represents real estate available for sale or rent.
-- **PropertyType**: Specifies the classification of properties.
-- **PStatusType**: Defines the availability or condition of a property.
-- **Appointment**: A scheduled visit to a property between a buyer and seller.
-- **AStatusType**: Indicates the actual information of an appointment.
-- **Review**: A user's feedback and rating about a property.
-- **Address**: Specifies the location of a property.
-- **Neighborhood**: Groups zones within a specific local area.
-- **District**: Represents a city localities.
-- **City**: Defines where in the globe the property is in.
-- **Province**: Defines where in the globe the property is in.
-- **RoadType**: Defines different classifications of streets and avenues.
-- **Cardinality**: Provides additional details related to addresses.
+- **Property**: Represents real estate available for sale or rent
+- **PropertyType**: Specifies the classification of properties
+- **PStatusType**: Defines the availability or condition of a property
+- **Appointment**: A scheduled visit to a property between a buyer and seller
+- **AStatusType**: Indicates the actual information of an appointment
+- **Review**: A user's feedback and rating about a property
+- **Address**: Specifies the location of a property
+- **Neighborhood**: Groups zones within a specific local area
+- **District**: Represents a city localities
+- **City**: Defines where in the globe the property is in
+- **Province**: Defines where in the globe the property is in
+- **RoadType**: Defines different classifications of streets and avenues
+- **Cardinality**: Provides additional details related to addresses
 
 #### 3.5.2 Frequency of use requirements
 
@@ -541,10 +543,15 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 #### 3.5.4 Integrity requirements
 
-- **LDR:** The system shall ensure that each property has a unique identifier and cannot be duplicated.  
-- **LDR:** The system shall ensure that property prices shall be greater than zero before being stored.   
+- **LDR:** The system shall ensure that each property has a unique identifier and cannot be duplicated
+- **LDR:** The system shall ensure that property prices shall be greater than zero before being stored
 - **LDR:** The system should verify that an appointment cannot be scheduled if the selected time slot is already booked by another user
 - **LDR:** The system shall ensure that the socioeconomic status of a property is a value between 1 and 6 when creating a new listing
+- **LDR:** The system shall forbid users with the buyer role to list, edit, or delete properties
+- **LDR:** The system shall forbid users with the buyer role to decide over appointments
+- **LDR:** The system shall forbid users with the buyer role to review properties
+- **LDR:** The system shall forbid users with the buyer role to access web application visits analytics
+- **LDR:** The system shall forbid users with the seller role to review properties
 
 #### 3.5.5 Data retention requirements
 
