@@ -488,7 +488,24 @@ We consider this table as a complete set of requirements. If an attribute is mar
 </table>
 
 
-falta listar las entidades y sus descripciones
+- **User**: Represents who interacts with properties, appointments, and other users.
+- **PersonUser**: A regular user with personal identity information.
+- **BusinessUser**: A company-associated user with business-related details.
+- **Subscription**: Tracks a user's active membership in the platform.
+- **Role**: Defines the permissions and accessibility of a user.
+- **UserType**: Categorizes users based on their function in the system.
+- **Property**: Represents real estate available for sale or rent.
+- **PropertyType**: Specifies the classification of properties.
+- **PStatusType**: Defines the availability or condition of a property.
+- **Appointment**: A scheduled visit to a property between a buyer and seller.
+- **AStatusType**: Indicates the actual information of an appointment.
+- **Review**: A user’s feedback and rating about a property or seller.
+- **Address**: Specifies the location of a property.
+- **Neighborhood**: Groups properties within a specific local area.
+- **City**: Defines where in the globe the property is in.
+- **Province**: Defines where in the globe the property is in.
+- **RoadType**: Defines different classifications of streets and avenues.
+- **Cardinality**: Provides additional details related to addresses.
 
 #### 3.5.2 Frequency of use requirements
 
