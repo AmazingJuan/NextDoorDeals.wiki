@@ -327,7 +327,9 @@ The only limitation is that the application programming interface (API) of the s
 **FR-21:** The **NDD** system COULD PROVIDE users WITH THE ABILITY TO rate and review other users
 - **Validation Criteria:** Users should be able to leave ratings and feedback on other users' profiles, and these should be publicly visible
 
-**FR-22:** The **NDD** system SHOULD BE ABLE TO send 
+**FR-22:** The **NDD** system SHOULD BE ABLE TO send FROM SendGrid SMPT THE user email confirmation
+
+**FR-23:** The **NDD** system SHOULD BE ABLE TO send FROM SendGrid SMPT THE user password change email
 
 ### 3.3 Usability requirements 
 
