@@ -361,29 +361,29 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 <tr>
 <td>User</td>
-<td>uid, username, password, profilePicture, rating, email, phone, userType, registrationTime</td>
-<td>int, string, string, string, float, string, string, int, datetime</td>
+<td>username, password, profilePicture, rating, email, phone, userType, registrationTime</td>
+<td>string, string, image ,float, string, string, string, datetime</td>
 <td>Property (manages, buys, sells), Appointment (asks for, decides over, interacts), PersonUser (could be a), BusinessUser (could be a), Subscription (acquires), User (chats with), UserType (possesses a)</td>
 </tr>
 
 <tr>
 <td>PersonUser</td>
-<td>uid, firstName, lastName, dni, dniType, DoB, age, role</td>
-<td>int, string, string, string, string, date, int, int</td>
+<td>firstName, lastName, dni, dniType, DoB, age, role</td>
+<td>string, string, string, string, date, int, string</td>
 <td>Role (possesses a)</td>
 </tr>
 
 <tr>
 <td>BusinessUser</td>
-<td>uid, businessName, rut, role</td>
-<td>int, string, string, int</td>
+<td>businessName, rut, role</td>
+<td>string, string, string</td>
 <td>Role (possesses a)</td>
 </tr>
 
 <tr>
 <td>Subscription</td>
 <td>belongsTo, startDate, endDate, isActive</td>
-<td>int, date, date, boolean</td>
+<td>string, date, date, boolean</td>
 <td></td>
 </tr>
 
@@ -396,8 +396,8 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 <tr>
 <td>Property</td>
-<td>id, name, rooms, photos, propertyType, price, socioeconomicStatus, status, antiquity</td>
-<td>int, string, int, string[], string, float, int, string, int</td>
+<td>name, rooms, photos, propertyType, price, socioeconomicStatus, status, antiquity</td>
+<td>string, int, image, string, float, int, string, int</td>
 <td>PropertyType (possesses), Address (located at), Review (gets), PStatusType (possesses)</td>
 </tr>
 
@@ -424,8 +424,8 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 <tr>
 <td>Appointment</td>
-<td>id, date, status</td>
-<td>int, datetime, string</td>
+<td>date, status</td>
+<td>datetime, string</td>
 <td>AStatusType (possesses)</td>
 </tr>
 
@@ -438,8 +438,8 @@ We consider this table as a complete set of requirements. If an attribute is mar
 
 <tr>
 <td>Review</td>
-<td>id, buyerID, rating, message</td>
-<td>int, int, float, string</td>
+<td>buyerID, rating, message</td>
+<td>int, float, string</td>
 <td>User (issues a)</td>
 </tr>
 
