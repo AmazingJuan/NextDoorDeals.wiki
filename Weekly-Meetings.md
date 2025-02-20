@@ -104,9 +104,9 @@ Also I converted the prior requirements made to the template shown in class</li>
 
 <details>
   <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
-<ul><li>I recorded the requirements in the project Backlog in addition to helping with sections of Deliverable 1 such as the logical database requirements.</li>
-<li>I had no major problems this week.</li>
-<li>I plan to continue with the functional requirements defined in sprint 1 for the project and meet with my colleagues to prepare the first presentation</li>
+<ul><li>I Implemented some tables at the databasement, and helped my teammates to implement the filters</li>
+<li>I had problems with the implement of the district filter because more things had to be implemented than I thought</li>
+<li>I plan to improve usability for the user, plan what will be done in sprint 2 with my teammates and reflected what we learned on Sprint 1</li>
 </ul>
 </details>
 
