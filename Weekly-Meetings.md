@@ -83,3 +83,31 @@ Also I converted the prior requirements made to the template shown in class</li>
 </ul>
 </details>
 
+
+# Weekly 4
+
+<details>
+  <summary><i>María Acevedo Suárez</i></summary>
+<ul><li>I helped finishing the deliverable number 1, and did the price filter requirement</li>
+<li>I haven't had a problem so far</li>
+<li>I have planned presenting the Pitch number 1, adn following with the creation of the website</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
+<ul><li>I improved Domain Model entities and attributes and did some modifications on Deliverable 1</li>
+<li>No problems yet. I'm just struggling with Django projects structure</li>
+<li>Start to fulfill  functional requirements based on priorization and completing Deliverable 1</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
+<ul><li>I recorded the requirements in the project Backlog in addition to helping with sections of Deliverable 1 such as the logical database requirements.</li>
+<li>I had no major problems this week.</li>
+<li>I plan to continue with the functional requirements defined in sprint 1 for the project and meet with my colleagues to prepare the first presentation</li>
+</ul>
+</details>
+
+
