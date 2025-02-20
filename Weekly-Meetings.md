@@ -96,9 +96,9 @@ Also I converted the prior requirements made to the template shown in class</li>
 
 <details>
   <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>I improved Domain Model entities and attributes and did some modifications on Deliverable 1</li>
-<li>No problems yet. I'm just struggling with Django projects structure</li>
-<li>Start to fulfill  functional requirements based on priorization and completing Deliverable 1</li>
+<ul><li>I helped my teammates to provide implementation for some requirements</li>
+<li>I'm confused about backlog and product arquetitecture concepts</li>
+<li>Sprint 2 planning</li>
 </ul>
 </details>
 
