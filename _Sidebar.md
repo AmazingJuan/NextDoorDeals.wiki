@@ -12,4 +12,4 @@
     1. [Weekly 1](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-1)
     1. [Weekly 2](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-2)
     1. [Weekly 3](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-3)
-    1. [Weekly 3](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-4)
+    1. [Weekly 4](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-4)
