@@ -110,4 +110,30 @@ Also I converted the prior requirements made to the template shown in class</li>
 </ul>
 </details>
 
+# Weekly 5
+
+<details>
+  <summary><i>María Acevedo Suárez</i></summary>
+<ul><li>Honestly, until now in terms of the project I haven't done anything due to other classes that I have, just the presentation of sprint 1</li>
+<li>I haven't had a problem so far 👯‍♀️ </li>
+<li>I have planned doing my functional requirements or starting them because my teammates need them to do their part</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
+<ul><li>I helped my teammates to provide implementation for some requirements</li>
+<li>I'm confused about backlog and product arquetitecture concepts</li>
+<li>Sprint 2 planning</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
+<ul><li>I Implemented some tables at the databasement, and helped my teammates to implement the filters</li>
+<li>I had problems with the implement of the district filter because more things had to be implemented than I thought</li>
+<li>I plan to improve usability for the user, plan what will be done in sprint 2 with my teammates and reflected what we learned on Sprint 1</li>
+</ul>
+</details>
+
 
