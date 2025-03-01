@@ -1,5 +1,6 @@
 ## Index
 1. [Sprint 1](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-1)
 2. [Sprint 2](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-2)
+    1. [High level design](https://github.com/AmazingJuan/NextDoorDeals/wiki/Sprint-2#High-level-design)
 2. [Weekly Meetings](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
     1. [Weekly 5](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-5)
