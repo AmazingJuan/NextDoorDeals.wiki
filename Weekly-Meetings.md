@@ -122,9 +122,9 @@ Also I converted the prior requirements made to the template shown in class</li>
 
 <details>
   <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>I helped my teammates to provide implementation for some requirements</li>
-<li>I'm confused about backlog and product arquetitecture concepts</li>
-<li>Sprint 2 planning</li>
+<ul><li>This week I discussed with my partners the possibility of implementing JS scripts in our web application.</li>
+<li>No problems yet.</li>
+<li>Sprint 2 planning as well</li>
 </ul>
 </details>
 
