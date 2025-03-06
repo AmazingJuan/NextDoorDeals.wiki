@@ -136,4 +136,33 @@ Also I converted the prior requirements made to the template shown in class</li>
 </ul>
 </details>
 
+# Weekly 6
+
+<details>
+  <summary><i>María Acevedo Suárez</i></summary>
+<ul><li>This week due to other assignments I haven't been completly focused on the project</li>
+<li>I haven't had a problem so far :D </li>
+<li>From now I'll start to do the requirements that are assigned to me, starting tomorrow </li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
+<ul><li>This week I discussed with my partners the possibility of implementing JS scripts in our web application.</li>
+<li>No problems yet.</li>
+<li>Sprint 2 planning as well</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
+<ul><li>I Implemented some tables at the databasement, and helped my teammates to implement the filters</li>
+<li>I had problems with the implement of the district filter because more things had to be implemented than I thought</li>
+<li>I plan to improve usability for the user, plan what will be done in sprint 2 with my teammates and reflected what we learned on Sprint 1</li>
+</ul>
+</details>
+
+
+
+
 
