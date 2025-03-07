@@ -148,9 +148,9 @@ Also I converted the prior requirements made to the template shown in class</li>
 
 <details>
   <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>This week I discussed with my partners the possibility of implementing JS scripts in our web application.</li>
+<ul><li>This week I worked on diagram sketches</li>
 <li>No problems yet.</li>
-<li>Sprint 2 planning as well</li>
+<li>Generate proper diagrams.</li>
 </ul>
 </details>
 
