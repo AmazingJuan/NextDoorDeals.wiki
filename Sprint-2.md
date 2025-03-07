@@ -3,3 +3,4 @@
 
 # Design skeches
 
+![IMG-20250306-WA0009](https://github.com/user-attachments/assets/f3e3f1b7-514a-46bf-981d-49a0506b7280)
