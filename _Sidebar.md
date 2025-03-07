@@ -5,3 +5,4 @@
    
 2. [Weekly Meetings](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
     1. [Weekly 5](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-5)
+    2. [Weekly 6](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#weekly-6)
