@@ -162,6 +162,33 @@ Also I converted the prior requirements made to the template shown in class</li>
 </ul>
 </details>
 
+# Weekly 7
+
+<details>
+  <summary><i>María Acevedo Suárez</i></summary>
+<ul><li>This week I worked on the code of the project, plus developing the diagrams for the deliverable</li>
+<li>Doing those diagrams are the worst thing ever :D </li>
+<li>I'll continue coding until code is finished for sprint 2</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
+<ul><li>This week I worked on diagram sketches</li>
+<li>No problems yet.</li>
+<li>Generate proper diagrams.</li>
+</ul>
+</details>
+
+<details>
+  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
+<ul><li>I Implemented some tables at the databasement, and helped my teammates to implement the filters</li>
+<li>I had problems with the implement of the district filter because more things had to be implemented than I thought</li>
+<li>I plan to improve usability for the user, plan what will be done in sprint 2 with my teammates and reflected what we learned on Sprint 1</li>
+</ul>
+</details>
+
+
 
 
 
