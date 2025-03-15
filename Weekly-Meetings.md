@@ -4,192 +4,202 @@ Here contributors will answer the following questions in order to measure progre
 - **Are you facing any problem or issues?**<br>
 - **What have you planned for this week?**<br>
 
-# Weekly 1
+# Project Progress Weekly Updates
 
-<details><summary><i>María Acevedo Suárez</i></summary>
-<ul><li>I helped doing the draft of the product vision board</li>
-<li>Right now there’s no issue so far</li>
-<li>I have planned starting the process of the wiki with all the information</li>
-</ul>
+## Table of Contents
+- [Weekly 1](#weekly-1)
+- [Weekly 2](#weekly-2)
+- [Weekly 3](#weekly-3)
+- [Weekly 4](#weekly-4)
+- [Weekly 5](#weekly-5)
+- [Weekly 6](#weekly-6)
+- [Weekly 7](#weekly-7)
+
+---
+
+### Weekly 1
+<details>
+<summary>María Acevedo Suárez</summary>
+
+- Helped draft the product vision board  
+- No current issues reported  
+- Planned to start organizing project wiki  
 </details>
 
 <details>
-  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>I helped my teammates to get Product Vision Board draft ready.</li>
-<li>I didn't understand 'Needs' section in Product Vision Board</li>
-<li>Receive feedback about Product Vision Board and create a GitHub to store all project files</li>
-</ul>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
+
+- Collaborated on Product Vision Board draft  
+- Faced challenges understanding 'Needs' section  
+- Planned GitHub repository setup and feedback incorporation  
 </details>
 
 <details>
-  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
-<ul><li>I helped my teammates to accomplish Product Vision Board homework</li>
-<li>I had problems to write Needs in the Product Vision Board</li>
-<li>I plan to produce 20 requiremientos based on Product Vision Board</li>
-</ul>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- Contributed to Product Vision Board completion  
+- Struggled with defining 'Needs' section  
+- Planned creation of 20 requirements based on vision board  
 </details>
 
+---
 
-# Weekly 2
-
+### Weekly 2
 <details>
-  <summary><i>María Acevedo Suárez</i></summary>
-<ul><li>I worked on Deliverable number 1 on section's 1.1 and 1.2,
-Also I converted the prior requirements made to the template shown in class</li>
-<li>In terms of the project in this moment I'm not having any problems besides my procrastination :) </li>
-<li>I have planned following my progress on the deliverable 1, probably completing two more sections</li>
-</ul>
-</details>
+<summary>María Acevedo Suárez</summary>
 
-<details>
-  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>I worked on Domain Model and created our repository wiki allowing people to visualize Sprint 1 related content</li>
-<li>I'm taking too long to get things done</li>
-<li>Receive feedback about Domain Model and work with my teammates to make progress on Deliverable 1</li>
-</ul>
+- Worked on Deliverable 1 sections 1.1-1.2  
+- Identified procrastination as personal challenge  
+- Planned to complete two more deliverable sections  
 </details>
 
 <details>
-  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
-<ul><li>I worked on the functions and the requirements priorization of the project, also I finished the vision board with my team</li>
-<li>I had a problem with the functions and requirements when focusing on the functionality, not on how that functionality will look or be presented.</li>
-<li>For this week, I plan to work with my teammates to make progress on Deliverable 1</li>
-</ul>
-</details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-# Weekly 3
-
-<details>
-  <summary><i>María Acevedo Suárez</i></summary>
-<ul><li>I worked on Deliverable number 1, completing various sections, almost getting it done</li>
-<li>In this moment I'm  not having any problems so far</li>
-<li>I have planned following my progress on the deliverable 1, getting it done by saturday and start to code the website with my partners</li>
-</ul>
+- Developed Domain Model and repository wiki  
+- Reported time management difficulties  
+- Planned collaborative work on Deliverable 1  
 </details>
 
 <details>
-  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>I improved Domain Model entities and attributes and did some modifications on Deliverable 1</li>
-<li>No problems yet. I'm just struggling with Django projects structure</li>
-<li>Start to fulfill  functional requirements based on priorization and completing Deliverable 1</li>
-</ul>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- Defined functions and requirements prioritization  
+- Focused excessively on functionality presentation  
+- Planned team collaboration on Deliverable 1  
+</details>
+
+---
+
+### Weekly 3
+<details>
+<summary>María Acevedo Suárez</summary>
+
+- Nearly completed Deliverable 1  
+- No blockers reported  
+- Planned finalization of deliverable and website coding start  
 </details>
 
 <details>
-  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
-<ul><li>I recorded the requirements in the project Backlog in addition to helping with sections of Deliverable 1 such as the logical database requirements.</li>
-<li>I had no major problems this week.</li>
-<li>I plan to continue with the functional requirements defined in sprint 1 for the project and meet with my colleagues to prepare the first presentation</li>
-</ul>
-</details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-
-# Weekly 4
-
-<details>
-  <summary><i>María Acevedo Suárez</i></summary>
-<ul><li>I helped finishing the deliverable number 1, and did the price filter requirement</li>
-<li>I haven't had a problem so far</li>
-<li>I have planned presenting the Pitch number 1, adn following with the creation of the website</li>
-</ul>
+- Refined Domain Model attributes  
+- Struggled with Django project structure  
+- Planned requirements implementation and deliverable completion  
 </details>
 
 <details>
-  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>I helped my teammates to provide implementation for some requirements</li>
-<li>I'm confused about backlog and product arquetitecture concepts</li>
-<li>Sprint 2 planning</li>
-</ul>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- Documented requirements in Backlog  
+- Assisted with database requirements section  
+- Planned preparation for first presentation  
+</details>
+
+---
+
+### Weekly 4
+<details>
+<summary>María Acevedo Suárez</summary>
+
+- Finalized Deliverable 1  
+- Implemented price filter feature  
+- Planned Pitch presentation and website development  
 </details>
 
 <details>
-  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
-<ul><li>I Implemented some tables at the databasement, and helped my teammates to implement the filters</li>
-<li>I had problems with the implement of the district filter because more things had to be implemented than I thought</li>
-<li>I plan to improve usability for the user, plan what will be done in sprint 2 with my teammates and reflected what we learned on Sprint 1</li>
-</ul>
-</details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-# Weekly 5
-
-<details>
-  <summary><i>María Acevedo Suárez</i></summary>
-<ul><li>Honestly, until now in terms of the project I haven't done anything due to other classes that I have, just the presentation of sprint 1</li>
-<li>I haven't had a problem so far 👯‍♀️ </li>
-<li>I have planned doing my functional requirements or starting them because my teammates need them to do their part</li>
-</ul>
+- Assisted with requirements implementation  
+- Confused about backlog vs architecture concepts  
+- Planned Sprint 2 preparation  
 </details>
 
 <details>
-  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>This week I discussed with my partners the possibility of implementing JS scripts in our web application.</li>
-<li>No problems yet.</li>
-<li>Sprint 2 planning as well</li>
-</ul>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- Implemented database tables and filters  
+- Faced district filter complexity challenges  
+- Planned usability improvements and Sprint 2 planning  
+</details>
+
+---
+
+### Weekly 5
+<details>
+<summary>María Acevedo Suárez</summary>
+
+- Focused on Sprint 1 presentation  
+- No technical issues reported  
+- Planned functional requirements implementation  
 </details>
 
 <details>
-  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
-<ul><li>I Implemented some tables at the databasement, and helped my teammates to implement the filters</li>
-<li>I had problems with the implement of the district filter because more things had to be implemented than I thought</li>
-<li>I plan to improve usability for the user, plan what will be done in sprint 2 with my teammates and reflected what we learned on Sprint 1</li>
-</ul>
-</details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-# Weekly 6
-
-<details>
-  <summary><i>María Acevedo Suárez</i></summary>
-<ul><li>This week due to other assignments I haven't been completly focused on the project</li>
-<li>I haven't had a problem so far :D </li>
-<li>From now I'll start to do the requirements that are assigned to me, starting tomorrow </li>
-</ul>
+- Explored JavaScript implementation options  
+- No blockers reported  
+- Continued Sprint 2 planning  
 </details>
 
 <details>
-  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>This week I worked on diagram sketches</li>
-<li>No problems yet.</li>
-<li>Generate proper diagrams.</li>
-</ul>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- Limited progress due to other commitments 
+- No technical issues reported
+- No plans
+</details>
+
+---
+
+### Weekly 6
+<details>
+<summary>María Acevedo Suárez</summary>
+
+- Limited progress due to other commitments  
+- No technical issues reported  
+- Planned requirements prioritization  
 </details>
 
 <details>
-  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
-<ul><li>I Implemented some tables at the databasement, and helped my teammates to implement the filters</li>
-<li>I had problems with the implement of the district filter because more things had to be implemented than I thought</li>
-<li>I plan to improve usability for the user, plan what will be done in sprint 2 with my teammates and reflected what we learned on Sprint 1</li>
-</ul>
-</details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-# Weekly 7
-
-<details>
-  <summary><i>María Acevedo Suárez</i></summary>
-<ul><li>This week I worked on the code of the project, plus developing the diagrams for the deliverable</li>
-<li>Doing those diagrams are the worst thing ever :D </li>
-<li>I'll continue coding until code is finished for sprint 2</li>
-</ul>
+- Created diagram sketches  
+- No blockers reported  
+- Planned formal diagram creation  
 </details>
 
 <details>
-  <summary><i>Juan Pablo de Jesus Avendaño Bustamante</i></summary>
-<ul><li>This week I worked on diagram sketches</li>
-<li>No problems yet.</li>
-<li>Generate proper diagrams.</li>
-</ul>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- Limited progress due to other commitments 
+- No technical issues reported
+- No plans. 
+</details>
+
+---
+
+### Weekly 7
+<details>
+<summary>María Acevedo Suárez</summary>
+
+- Coded project features and developed diagrams  
+- Expressed frustration with diagram creation  
+- Planned Sprint 2 coding completion  
 </details>
 
 <details>
-  <summary><i>Diego Andrés Gonzalez Graciano</i></summary>
-<ul><li>I Implemented some tables at the databasement, and helped my teammates to implement the filters</li>
-<li>I had problems with the implement of the district filter because more things had to be implemented than I thought</li>
-<li>I plan to improve usability for the user, plan what will be done in sprint 2 with my teammates and reflected what we learned on Sprint 1</li>
-</ul>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
+
+- This time I implemented many FR such as view property details, sign up, login, publish a property, etc.  
+- Since I'm not very familiar with the Django framework and web development, everything I want to do requires searching through the documentation
+- Continue with FR implementation.
 </details>
 
+<details>
+<summary>Diego Andrés Gonzalez Graciano</summary>
 
-
-
-
-
+- Limited progress due to other commitments 
+- No technical issues reported
+- Finish diagrams.
+</details>
