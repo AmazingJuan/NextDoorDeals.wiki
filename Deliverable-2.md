@@ -50,9 +50,10 @@ The project is hosted in this [repository](https://github.com/AmazingJuan/NextDo
 
 ## 5. Project management
 
-Weekly meetings: [You can access to the weekly meetings throught this link](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
+#### Weekly meetings:
+[You can access to the weekly meetings throught this link](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
 
-Sprint retrospective: 
+#### Sprint retrospective: 
 What should we continue to do (best practices)? We should continue working as a team, assigning different requiriements to each memeber group 
 What should we start doing (process improvements)? Focusing more on the project and start researching more on django 
 What should we stop doing (process problems and bottlenecks)?). We should stop thinking is not a MVP. 
