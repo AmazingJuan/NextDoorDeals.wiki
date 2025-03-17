@@ -20,3 +20,5 @@ Data Model:
 
 ![DataPersistenceNextDoorDeals drawio-1](https://github.com/user-attachments/assets/dda1ab70-53a6-439b-a324-eba7c43f6633)
 
+## 4. Video
+[Click here to watch the video](https://youtu.be/RicRz3e3gjk)
