@@ -50,22 +50,22 @@ The project is hosted in this [repository](https://github.com/AmazingJuan/NextDo
 
 ## 5. Project management
 
-#### Weekly meetings:
+### Weekly meetings:
 [You can access to the weekly meetings throught this link](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
 
-#### Sprint Retrospective
+### Sprint Retrospective:
 
-## What should we continue doing?
+#### What should we continue doing?
 - **Teamwork**: Continue collaborating in an organized way and maintaining clear communication.
 - **Task distribution**: Assigning specific requirements to each team member has worked well and allows us to make progress in parallel.
 - **Progress follow-up**: Keep holding short meetings to review progress and make necessary adjustments.
 
-## What should we start doing?
+#### What should we start doing?
 - **Focus more on the project**: Dedicate more time and attention to the project to meet deadlines and ensure quality.
 - **Research more about Django**: Learn more about how the framework works to develop more efficiently.
 - **Plan ahead**: Identify potential issues early and document key decisions to maintain clarity in our process.
 
-## What should we stop doing?
+#### What should we stop doing?
 - **Thinking it's not an MVP**: We need to focus on the essential features for the Minimum Viable Product and avoid unnecessary tasks.
 - **Leaving tasks for the last minute**: Postponing critical work creates stress and impacts quality; we should aim for steady progress.
 - **Working with unclear tasks**: Avoid starting work without a clear understanding of what needs to be delivered.
