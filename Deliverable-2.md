@@ -11,9 +11,9 @@ Deployment diagram which shows the physical structure of our projectDeployment d
 ### 1.2 Component Diagram
 
 Component Diagram showing the functions offered by each component:
+
 ![squirtQueen](https://github.com/user-attachments/assets/dd078d1c-abd0-4127-a197-ac76917964e3)
 
-### Poner component diagram acá
 
 ### 1.3 Data Model
 
