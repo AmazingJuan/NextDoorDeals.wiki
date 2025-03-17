@@ -172,7 +172,7 @@ Here contributors will answer the following questions in order to measure progre
 <details>
 <summary>Diego Andrés Gonzalez Graciano</summary>
 
-- Limited progress due to other commitments 
+-  
 - No technical issues reported
 - No plans. 
 </details>
@@ -199,7 +199,7 @@ Here contributors will answer the following questions in order to measure progre
 <details>
 <summary>Diego Andrés Gonzalez Graciano</summary>
 
-- Limited progress due to other commitments 
+- I helped with the implementation of different FRs
 - No technical issues reported
-- Finish diagrams.
+- Finish deliverable 2 and make some diagrams of the project
 </details>
