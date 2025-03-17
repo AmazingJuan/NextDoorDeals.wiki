@@ -35,7 +35,8 @@ Data Model used to organize the relationships between entities in our database, 
 
 ![homePropiedadPublicada](https://github.com/user-attachments/assets/abc36974-c432-4f8c-b698-fb8b930491ef)
 
-[Link to the Mockup](https://marvelapp.com/prototype/92dghah)
+#### Link to the mockup:
+[Here](https://marvelapp.com/prototype/92dghah)
 
 ## 3. Repository 
 
