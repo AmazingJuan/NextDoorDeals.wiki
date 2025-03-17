@@ -7,10 +7,12 @@ Here contributors will answer the following questions in order to measure progre
 # Project Progress Weekly Updates
 
 ## Table of Contents
+### Sprint 1
 - [Weekly 1](#weekly-1)
 - [Weekly 2](#weekly-2)
 - [Weekly 3](#weekly-3)
 - [Weekly 4](#weekly-4)
+### Sprint 2
 - [Weekly 5](#weekly-5)
 - [Weekly 6](#weekly-6)
 - [Weekly 7](#weekly-7)
