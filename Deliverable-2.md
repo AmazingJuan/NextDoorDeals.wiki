@@ -12,8 +12,7 @@ Deployment diagram which shows the physical structure of our projectDeployment d
 
 Component Diagram showing the functions offered by each component:
 
-![squirtQueen](https://github.com/user-attachments/assets/dd078d1c-abd0-4127-a197-ac76917964e3)
-
+![ComponentNextDoorDeals drawio](https://github.com/user-attachments/assets/af1b9df5-177e-446b-a9e5-53fee182d3ef)
 
 ### 1.3 Data Model
 
