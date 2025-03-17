@@ -6,4 +6,17 @@
 
 Deployment diagram which shows the physical structure of our projectDeployment diagram which shows the physical structure of our project:
 
-[DespliegueNextDoorDeals.drawio.pdf](https://github.com/user-attachments/files/19278823/DespliegueNextDoorDeals.drawio.pdf)
+![DespliegueNextDoorDeals drawio-1](https://github.com/user-attachments/assets/4d60ea9b-f190-4be5-9b22-9d925b43efe4)
+
+### 1.2 Component Diagram
+
+Component Diagram:
+
+aqui
+
+### 1.3 Data Model
+
+Data Model: 
+
+![DataPersistenceNextDoorDeals drawio-1](https://github.com/user-attachments/assets/dda1ab70-53a6-439b-a324-eba7c43f6633)
+
