@@ -23,6 +23,7 @@ Data Model used to organize the relationships between entities in our database, 
 
 ## 2. Mockup 
 
+
 https://marvelapp.com/prototype/92dghah
 
 
@@ -31,6 +32,8 @@ https://marvelapp.com/prototype/92dghah
 [Click here to watch the video](https://youtu.be/RicRz3e3gjk)
 
 ## 5. Project management
+
+Weekly meetings: 
 
 Sprint retrospective: 
 What should we continue to do (best practices)? We should continue working as a team, assigning different requiriements to each memeber group 
