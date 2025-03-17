@@ -23,6 +23,14 @@ Data Model used to organize the relationships between entities in our database, 
 
 ## 2. Mockup 
 
+![homeWAccount](https://github.com/user-attachments/assets/4dd9fc26-3da1-4038-9db6-d77244c4040e)
+![login](https://github.com/user-attachments/assets/7d35ddb3-ad84-4ae1-b9de-7eb4c3a0f7ed)
+![propiedadPublicada](https://github.com/user-attachments/assets/17592bcb-f505-4493-a82a-d2696434021c)
+![singupFirstName](
+![signupFilled](https://github.com/user-attachments/assets/55bd218c-6770-4316-85c0-57a481e22fe4)
+![favoritoFilter](https://github.com/user-attachments/assets/000f471f-4fc4-4c18-9a06-d22f36645f14)
+![homePropiedadPublicada](https://github.com/user-attachments/assets/abc36974-c432-4f8c-b698-fb8b930491ef)
+
 
 https://marvelapp.com/prototype/92dghah
 
@@ -31,9 +39,11 @@ https://marvelapp.com/prototype/92dghah
 ## 4. Video
 [Click here to watch the video](https://youtu.be/RicRz3e3gjk)
 
+
 ## 5. Project management
 
 Weekly meetings: 
+
 
 Sprint retrospective: 
 What should we continue to do (best practices)? We should continue working as a team, assigning different requiriements to each memeber group 
