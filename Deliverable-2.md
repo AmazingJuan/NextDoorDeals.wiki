@@ -10,13 +10,13 @@ Deployment diagram which shows the physical structure of our projectDeployment d
 
 ### 1.2 Component Diagram
 
-Component Diagram:
+Component Diagram showing the functions offered by each component:
 
-aqui
+### Poner component diagram acá
 
 ### 1.3 Data Model
 
-Data Model: 
+Data Model:
 
 ![DataPersistenceNextDoorDeals drawio-1](https://github.com/user-attachments/assets/dda1ab70-53a6-439b-a324-eba7c43f6633)
 
