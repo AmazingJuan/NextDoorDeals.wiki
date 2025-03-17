@@ -66,6 +66,6 @@ The project is hosted in this [repository](https://github.com/AmazingJuan/NextDo
 - **Plan ahead**: Identify potential issues early and document key decisions to maintain clarity in our process.
 
 #### What should we stop doing?
-- **Thinking it's not an MVP**: We need to focus on the essential features for the Minimum Viable Product and avoid unnecessary tasks.
+- **Thinking it's not an MVP**: We need to stop focussing on the essential features for the Minimum Viable Product and avoid unnecessary tasks.
 - **Leaving tasks for the last minute**: Postponing critical work creates stress and impacts quality; we should aim for steady progress.
 - **Working with unclear tasks**: Avoid starting work without a clear understanding of what needs to be delivered.
