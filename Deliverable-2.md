@@ -46,8 +46,7 @@ The project is hosted in this [repository](https://github.com/AmazingJuan/NextDo
 
 ## 5. Project management
 
-Weekly meetings: 
-
+Weekly meetings: [You can access to the weekly meetings throught this link](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
 
 Sprint retrospective: 
 What should we continue to do (best practices)? We should continue working as a team, assigning different requiriements to each memeber group 
