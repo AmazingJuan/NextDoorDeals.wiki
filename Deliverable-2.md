@@ -21,5 +21,18 @@ Data Model used to organize the relationships between entities in our database, 
 
 ![DataPersistenceNextDoorDeals drawio-1](https://github.com/user-attachments/assets/dda1ab70-53a6-439b-a324-eba7c43f6633)
 
+## 2. Mockup 
+
+https://marvelapp.com/prototype/92dghah
+
+
+
 ## 4. Video
 [Click here to watch the video](https://youtu.be/RicRz3e3gjk)
+
+## 5. Project management
+
+Sprint retrospective: 
+What should we continue to do (best practices)? We should continue working as a team, assigning different requiriements to each memeber group 
+What should we start doing (process improvements)? Focusing more on the project and start researching more on django 
+What should we stop doing (process problems and bottlenecks)?). We should stop thinking is not a MVP. 
