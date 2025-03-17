@@ -12,7 +12,7 @@ Deployment diagram which shows the physical structure of our projectDeployment d
 
 Component Diagram showing the functions offered by each component:
 
-![ComponentNextDoorDeals drawio](https://github.com/user-attachments/assets/af1b9df5-177e-446b-a9e5-53fee182d3ef)
+![ComponentNextDoorDeals drawio-1](https://github.com/user-attachments/assets/7fa9e32a-4c1e-4f70-a80b-8f74ddc5d1de)
 
 ### 1.3 Data Model
 
