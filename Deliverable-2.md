@@ -17,7 +17,7 @@ Component Diagram showing the functions offered by each component:
 
 ### 1.3 Data Model
 
-Data Model:
+Data Model used to organize the relationships between entities in our database, abstracted from the Domain Model:
 
 ![DataPersistenceNextDoorDeals drawio-1](https://github.com/user-attachments/assets/dda1ab70-53a6-439b-a324-eba7c43f6633)
 
