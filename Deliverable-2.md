@@ -34,10 +34,14 @@ Data Model used to organize the relationships between entities in our database, 
 
 https://marvelapp.com/prototype/92dghah
 
+## 3. Repository 
+
+The project is hosted in this [repository](https://github.com/AmazingJuan/NextDoorDeals), and [you can access the README through this link](https://github.com/AmazingJuan/NextDoorDeals/blob/main/README.md).
 
 
 ## 4. Video
-[Click here to watch the video](https://youtu.be/RicRz3e3gjk)
+
+[Click here to watch the video of the explanation](https://youtu.be/RicRz3e3gjk)
 
 
 ## 5. Project management
