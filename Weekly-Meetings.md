@@ -205,3 +205,28 @@ Here contributors will answer the following questions in order to measure progre
 - No technical issues reported
 - Finish deliverable 2 and make some diagrams of the project
 </details>
+
+### Weekly 8
+<details>
+<summary>María Acevedo Suárez</summary>
+
+- Coded to finish the implementation  
+- Those diagrams are -not easy to make 
+- Sprint2 
+</details>
+
+<details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
+
+- This time I implemented many FR such as view property details, sign up, login, publish a property, etc.  
+- Since I'm not very familiar with the Django framework and web development, everything I want to do requires searching through the documentation
+- Continue with FR implementation.
+</details>
+
+<details>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- Make the Deployment Diagram, The Data Model and helped with the implementation to finish the FR
+- I had problems with de Data Model, looking for all the models 'cause we made some changes respect to the Domain Model presented in the Sprint 1 
+- Start planning the Sprint 3 with my teammates
+</details>
