@@ -218,9 +218,9 @@ Here contributors will answer the following questions in order to measure progre
 <details>
 <summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-- This time I implemented many FR such as view property details, sign up, login, publish a property, etc.  
-- Since I'm not very familiar with the Django framework and web development, everything I want to do requires searching through the documentation
-- Continue with FR implementation.
+- I focused on code implementation as my partners did.
+- No problems during this week.
+- Plan Sprint 2 delivery.
 </details>
 
 <details>
