@@ -276,7 +276,7 @@ Here contributors will answer the following questions in order to measure progre
 <details>
 <summary>Diego Andrés Gonzalez Graciano</summary>
 
-- Make the Deployment Diagram, The Data Model and helped with the implementation to finish the FR
-- I had problems with de Data Model, looking for all the models 'cause we made some changes respect to the Domain Model presented in the Sprint 1 
-- Start planning the Sprint 3 with my teammates
+- I receive feedback from deliverable 2, and continue seeing what we can improve for sprint 3 with my teammates
+- No problems during this week about the project.
+- Ensure focus on data analytics for sprint 3
 </details>
