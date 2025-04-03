@@ -255,3 +255,28 @@ Here contributors will answer the following questions in order to measure progre
 - I had problems with de Data Model, looking for all the models 'cause we made some changes respect to the Domain Model presented in the Sprint 1 
 - Start planning the Sprint 3 with my teammates
 </details>
+
+### Weekly 10
+<details>
+<summary>María Acevedo Suárez</summary>
+
+- Planning the sprint 3  
+- No problem at all 
+- Start to develop deliverable number 3 
+</details>
+
+<details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
+
+- I focused on code implementation as my partners did.
+- No problems during this week.
+- Plan Sprint 2 delivery.
+</details>
+
+<details>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- Make the Deployment Diagram, The Data Model and helped with the implementation to finish the FR
+- I had problems with de Data Model, looking for all the models 'cause we made some changes respect to the Domain Model presented in the Sprint 1 
+- Start planning the Sprint 3 with my teammates
+</details>
