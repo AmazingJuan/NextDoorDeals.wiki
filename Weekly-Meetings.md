@@ -268,9 +268,9 @@ Here contributors will answer the following questions in order to measure progre
 <details>
 <summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-- I focused on code implementation as my partners did.
+- Sprint 3 Planning
 - No problems during this week.
-- Plan Sprint 2 delivery.
+- Search how to implement data analysis requirement.
 </details>
 
 <details>
