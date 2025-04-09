@@ -1,4 +1,5 @@
 # Homework UI / UX
+
 ## Logo NextDoorDeals
 
 ![logo NDD](https://github.com/user-attachments/assets/9af0a248-3bfe-4c55-b0f6-c6aea4a505d8)
