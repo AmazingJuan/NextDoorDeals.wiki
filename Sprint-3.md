@@ -6,13 +6,11 @@
 
 ## Slogan
 
-Home is just a deal away!
+**_Home is just a deal away!_**
 
 ## Color palette 
 
 ![image](https://github.com/user-attachments/assets/039e888c-a25b-482d-ad66-b673c2652baf)
-![image](https://github.com/user-attachments/assets/9174ecb6-511c-4f41-830c-49dc46266ef8)
-![image](https://github.com/user-attachments/assets/2fd9504e-7dfb-41f7-83f9-cf6358d2654e)
 
 ## System Auto-Evaluation
 
