@@ -21,9 +21,29 @@ This diagram was practically rebuilt. Function names were updated to match the s
 ### 1.3 Data Model
 
 Data Model used to organize the relationships between entities in our database, abstracted from the Domain Model:
+![Entity Relationship Diagram1](https://github.com/user-attachments/assets/b835f094-4f3d-4ac3-9daf-5a303226d042)
 
+We added some tables and deleted some others. We added Visit and deleted Province.
 
 ## 2. Corporate Image
+
+### Logo NextDoorDeals
+
+![logo NDD](https://github.com/user-attachments/assets/9af0a248-3bfe-4c55-b0f6-c6aea4a505d8)
+
+### Slogan
+
+**_Home is just a deal away!_**
+
+### Color palette 
+
+![image](https://github.com/user-attachments/assets/039e888c-a25b-482d-ad66-b673c2652baf)
+
+There are some proofs of us using the corporate image on the web application:
+
+![image](https://github.com/user-attachments/assets/ba499991-621a-4b3a-863c-09952822eece)
+
+![image](https://github.com/user-attachments/assets/d9b57b64-c947-4bd7-94d8-8e907bd7fe6c)
 
 
 ## 3. Repository 
