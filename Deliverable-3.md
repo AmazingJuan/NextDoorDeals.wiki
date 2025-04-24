@@ -29,15 +29,19 @@ The project is hosted in this [repository](https://github.com/AmazingJuan/NextDo
 
 ## 4. Video
 
-[Click here to watch the video of the explanation]()
+[Click here to watch the video of the explanation](https://youtu.be/XoySP8axm1I)
 
 
 ## 5. Project management
 
-### Weekly meetings:
-[You can access to the weekly meetings throught this link](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
+### 5.1 Backlog
 
-### Sprint Retrospective:
+You can access to the Backlog project [throught this link](https://github.com/users/AmazingJuan/projects/4)
+
+### 5.2 Weekly meetings:
+You can access to the weekly meetings [throught this link](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings)
+
+### 5.3 Sprint Retrospective:
 
 #### What should we continue doing?
 
@@ -47,3 +51,6 @@ The project is hosted in this [repository](https://github.com/AmazingJuan/NextDo
 
 #### What should we stop doing?
 
+## 6. Sprint Review
+
+**This item is made during class time**
