@@ -6,6 +6,10 @@
 
 Deployment diagram which shows the physical structure of our projectDeployment diagram which shows the physical structure of our project:
 
+In the deployment diagram, only the list of libraries in the `requirements.txt` file was updated in order to keep the execution environment up to date. No changes were made to the database or the overall architecture, as it was designed from the beginning with the final product in mind. Although some tables have not yet been implemented, they were included from the start as part of future planning.
+
+![DespliegueNextDoorDealsSprint3 drawio](https://github.com/user-attachments/assets/035dc864-c361-4358-a483-0d8552007fef)
+
 ### 1.2 Component Diagram
 
 Component Diagram showing the functions offered by each component:
