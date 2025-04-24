@@ -14,11 +14,13 @@ In the deployment diagram, only the list of libraries in the `requirements.txt` 
 
 Component Diagram showing the functions offered by each component:
 
+This diagram was practically rebuilt. Function names were updated to match the system's functional requirements, and component dependencies were also adjusted. Despite these changes, the same core components (Property and Account) were retained, maintaining the overall structure of the previous design.
+
+![ComponentesNextDoorDeals drawio](https://github.com/user-attachments/assets/26920ff6-10b0-43db-984c-50039bc4f1a2)
+
 ### 1.3 Data Model
 
 Data Model used to organize the relationships between entities in our database, abstracted from the Domain Model:
-
-This diagram was practically rebuilt. Function names were updated to match the system's functional requirements, and component dependencies were also adjusted. Despite these changes, the same core components (Property and Account) were retained, maintaining the overall structure of the previous design.
 
 
 ## 2. Corporate Image
