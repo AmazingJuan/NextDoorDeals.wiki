@@ -280,3 +280,28 @@ Here contributors will answer the following questions in order to measure progre
 - No problems during this week about the project.
 - Ensure focus on data analytics for sprint 3
 </details>
+
+### Weekly after semana santa
+<details>
+<summary>María Acevedo Suárez</summary>
+
+-  We as a group presented sprint number 3  
+- No problem at all, although that pitch was horrible to present
+- Start to chill a lil bit and planning the final sprint 
+</details>
+
+<details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
+
+- Sprint 3 Planning
+- No problems during this week.
+- Search how to implement data analysis requirement.
+</details>
+
+<details>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+- I receive feedback from deliverable 2, and continue seeing what we can improve for sprint 3 with my teammates
+- No problems during this week about the project.
+- Ensure focus on data analytics for sprint 3
+</details>
