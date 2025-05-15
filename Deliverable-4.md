@@ -8,7 +8,7 @@
 
 ### 2.2 Implementation View
 
-### Data Model
+### 2.3 Data Model
 
 ## 3. Usability analysis
 
