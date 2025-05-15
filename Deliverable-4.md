@@ -18,7 +18,7 @@ The project is hosted in this [repository](https://github.com/AmazingJuan/NextDo
 
 ## 5. Video
 
-[Click here to watch the video of the explanation]()
+[Click here to watch the video of the explanation](https://youtu.be/uy1KSbQLpnw)
 
 ## 6. Project management
 
