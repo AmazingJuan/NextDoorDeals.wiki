@@ -1,37 +1,7 @@
-# Homework UI / UX
-
-## Logo NextDoorDeals
-
-![logo NDD](https://github.com/user-attachments/assets/9af0a248-3bfe-4c55-b0f6-c6aea4a505d8)
-
-## Slogan
-
-**_Home is just a deal away!_**
-
-## Color palette 
-
-![image](https://github.com/user-attachments/assets/039e888c-a25b-482d-ad66-b673c2652baf)
-
-## System Auto-Evaluation
-
-For our self-assessment, we define a scale from 0 to 5, where 0 means it is not implemented, and 5 means it is perfectly implemented.
-
-**1.** Visibility of system status (3)
-
-**2.** Match between system and the real world (4)
-
-**3.** User control and freedom (0)
-
-**4.** Consistency and standards (5)
-
-**5.** Error prevention (3)
-
-**6.** Minimize user memory load (5)
-
-**7.** Flexibility and efficiency of use (3)
-
-**8.** Aesthetic and minimalist design (5)
-
-**9.** Help users recognize, diagnose, and recover from errors (2)
-
-**10.** Help and documentation (0)
+# Sprint 3 
+## Homeworks
+You can find this sprint homeworks [here](https://github.com/AmazingJuan/NextDoorDeals/wiki/Homeworks-Sprint-3).
+## Deliverable
+You can find this sprint deliverable [here](https://github.com/AmazingJuan/NextDoorDeals/wiki/Deliverable-3)
+## Weekly meetings.
+You can find this sprint weekly meetings [here](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#sprint-3)
