@@ -82,17 +82,12 @@ You can access to the weekly meetings [throught this link](https://github.com/Am
 
 #### What should we continue doing?
 
-- 
+- Implementing requirements with sufficient lead time.
 
 #### What should we start doing?
 
-- Planning task better. No teamwork was evident during the process — by teamwork, we mean the ability to make decisions and track improvements collectively. Throughout the semester, only one person in the group made the most important decisions.
-
-- 
+- Planning tasks better. No teamwork was evident during the process — by teamwork, we mean the ability to make decisions and track improvements collectively. Throughout the semester, only one person in the group made the most important decisions.
 
 #### What should we stop doing?
 
-
-## 7. Sprint Review
-
-**This item is made during class time**
+- Delaying documentation tasks until the last minute.
