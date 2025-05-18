@@ -1,4 +1,4 @@
-# Sprint 1 
+# Sprint 2 
 ## Homeworks
 You can find this sprint homeworks [here](https://github.com/AmazingJuan/NextDoorDeals/wiki/Homeworks-Sprint-2).
 ## Deliverable
