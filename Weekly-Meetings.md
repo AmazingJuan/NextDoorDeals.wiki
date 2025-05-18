@@ -16,7 +16,10 @@ Here contributors will answer the following questions in order to measure progre
 - [Weekly 5](#weekly-5)
 - [Weekly 6](#weekly-6)
 - [Weekly 7](#weekly-7)
-
+### Sprint 3
+- [Weekly 8](#weekly-8)
+- [Weekly 9](#weekly-9)
+- [Weekly 10](#weekly-10)
 ---
 
 ### Weekly 1
