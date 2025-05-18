@@ -37,9 +37,15 @@
 
 ### 2.1 Deployment View
 
+![DespliegueNextDoorDealsSprint3](https://github.com/user-attachments/assets/456aa0b1-a95b-424d-a60a-5ccf42210fd2)
+
 ### 2.2 Implementation View
 
+
+
 ### 2.3 Data Model
+
+
 
 ## 3. Usability analysis
 
