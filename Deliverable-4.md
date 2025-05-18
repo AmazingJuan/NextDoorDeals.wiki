@@ -49,6 +49,18 @@
 
 ## 3. Usability analysis
 
+| Comment / Observation                                             | Possible Improvement Action                                                            | Improvement Implemented (Yes / No) |
+|------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------|
+| There's no guidance on how or where to buy a subscription        | Add a button to the navbar that links to the subscription purchase page               | No                                 |
+| Filtering by SES makes it difficult to select only one value     | Allow users to select a single SES value when filtering properties                     | Yes                                |
+| Loading statistics is slow (when the property has >200k visits)  | Cache charts and only regenerate them when the underlying statistics have changed      | No                                 |
+
+
+People who shared their thoughts about our web application:
+
+- Paola Vallejo (teacher)
+- Stefanny Ortiz
+
 ## 4. Repository 
 
 The project is hosted in this [repository](https://github.com/AmazingJuan/NextDoorDeals), and [you can access the README through this link](https://github.com/AmazingJuan/NextDoorDeals/blob/main/README.md).
@@ -70,9 +82,13 @@ You can access to the weekly meetings [throught this link](https://github.com/Am
 
 #### What should we continue doing?
 
+- 
 
 #### What should we start doing?
 
+- Planning task better. No teamwork was evident during the process — by teamwork, we mean the ability to make decisions and track improvements collectively. Throughout the semester, only one person in the group made the most important decisions.
+
+- 
 
 #### What should we stop doing?
 
