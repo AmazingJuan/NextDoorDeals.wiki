@@ -1,7 +1,7 @@
-# High level design
-![Imagen de WhatsApp 2025-03-01 a las 17 00 19_ba51a936](https://github.com/user-attachments/assets/e5cc4239-1efd-4e98-8bd0-21d19b40873c)
-
-# Design skeches
-
-![IMG-20250306-WA0009](https://github.com/user-attachments/assets/f3e3f1b7-514a-46bf-981d-49a0506b7280)
-![Imagen de WhatsApp 2025-03-07 a las 18 38 15_4902d20b](https://github.com/user-attachments/assets/b647c71d-ea88-411c-bee8-bac6aac2ae7b)
+# Sprint 1 
+## Homeworks
+You can find this sprint homeworks [here](https://github.com/AmazingJuan/NextDoorDeals/wiki/Homeworks-Sprint-2).
+## Deliverable
+You can find this sprint deliverable [here](https://github.com/AmazingJuan/NextDoorDeals/wiki/Deliverable-2)
+## Weekly meetings.
+You can find this sprint weekly meetings [here](https://github.com/AmazingJuan/NextDoorDeals/wiki/Weekly-Meetings#sprint-2)
