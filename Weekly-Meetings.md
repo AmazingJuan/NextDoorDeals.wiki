@@ -16,10 +16,18 @@ Here contributors will answer the following questions in order to measure progre
 - [Weekly 5](#weekly-5)
 - [Weekly 6](#weekly-6)
 - [Weekly 7](#weekly-7)
-### Sprint 3
 - [Weekly 8](#weekly-8)
+### Sprint 3
 - [Weekly 9](#weekly-9)
 - [Weekly 10](#weekly-10)
+- [Weekly 11](#weekly-11)
+### Sprint 4
+- [Weekly 12](#weekly-12)
+- [Weekly 13](#weekly-13)
+- [Weekly 14](#weekly-14)
+- [Weekly 15](#weekly-15)
+
+
 ---
 
 ### Weekly 1
@@ -47,8 +55,6 @@ Here contributors will answer the following questions in order to measure progre
 - Planned creation of 20 requirements based on vision board  
 </details>
 
----
-
 ### Weekly 2
 <details>
 <summary>María Acevedo Suárez</summary>
@@ -74,8 +80,6 @@ Here contributors will answer the following questions in order to measure progre
 - Planned team collaboration on Deliverable 1  
 </details>
 
----
-
 ### Weekly 3
 <details>
 <summary>María Acevedo Suárez</summary>
@@ -100,8 +104,6 @@ Here contributors will answer the following questions in order to measure progre
 - Assisted with database requirements section  
 - Planned preparation for first presentation  
 </details>
-
----
 
 ### Weekly 4
 <details>
@@ -155,8 +157,6 @@ Here contributors will answer the following questions in order to measure progre
 - No plans
 </details>
 
----
-
 ### Weekly 6
 <details>
 <summary>María Acevedo Suárez</summary>
@@ -181,8 +181,6 @@ Here contributors will answer the following questions in order to measure progre
 - No technical issues reported
 - No plans. 
 </details>
-
----
 
 ### Weekly 7
 <details>
@@ -233,6 +231,8 @@ Here contributors will answer the following questions in order to measure progre
 - I had problems with de Data Model, looking for all the models 'cause we made some changes respect to the Domain Model presented in the Sprint 1 
 - Start planning the Sprint 3 with my teammates
 </details>
+
+---
 
 ### Weekly 9
 <details>
@@ -296,9 +296,9 @@ Here contributors will answer the following questions in order to measure progre
 <details>
 <summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-- Sprint 3 Planning
+- Presented sprint number 3
 - No problems during this week.
-- Search how to implement data analysis requirement.
+- Planning tasks on how to implement different APIS on our code.
 </details>
 
 <details>
@@ -309,6 +309,7 @@ Here contributors will answer the following questions in order to measure progre
 - Ensure focus on data analytics for sprint 3
 </details>
 
+---
 ### Weekly 12
 <details>
 <summary>María Acevedo Suárez</summary>
@@ -338,6 +339,32 @@ Here contributors will answer the following questions in order to measure progre
 <details>
 <summary>María Acevedo Suárez</summary>
 
+-  I took a little rest this week
+- No problem at all, just wanna end this masacre pls help
+- Sprint 4 Planning
+</details>
+
+<details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
+
+-  I took a little rest this week
+- No problems
+- Sprint 4 Planning
+</details>
+
+<details>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+
+-  I took a little rest this week
+- No problem at all, just wanna end this masacre pls help
+- Sprint 4 Planning
+</details>
+
+
+### Weekly 14
+<details>
+<summary>María Acevedo Suárez</summary>
+
 -  We finished the deilverable number 4
 - No problem at all, just wanna end this masacre pls help
 - I'll finish some details that are left over 
@@ -346,9 +373,9 @@ Here contributors will answer the following questions in order to measure progre
 <details>
 <summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
 
-- Sprint 3 Planning
+- Implemented many requirements such as Google Maps API implementation, stripe API implementation and so on.
 - No problems during this week.
-- Search how to implement data analysis requirement.
+- Recieve feedback about this sprint.
 </details>
 
 <details>
@@ -358,3 +385,29 @@ Here contributors will answer the following questions in order to measure progre
 - No problems during this week about the project.
 - Ensure focus on data analytics for sprint 3
 </details>
+
+### Weekly 15
+<details>
+<summary>María Acevedo Suárez</summary>
+
+-  Finished sprint 4
+- No problem at all
+- Project finished
+</details>
+
+<details>
+<summary>Juan Pablo de Jesus Avendaño Bustamante</summary>
+
+-  Finished sprint 4
+- No problem at all
+- Project finished
+</details>
+
+<details>
+<summary>Diego Andrés Gonzalez Graciano</summary>
+-  Finished sprint 4
+- No problem at all
+- Project finished
+</details>
+
+---
