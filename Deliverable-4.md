@@ -41,11 +41,11 @@
 
 ### 2.2 Implementation View
 
-
+![ComponentesNextDoorDeals drawio](https://github.com/user-attachments/assets/26920ff6-10b0-43db-984c-50039bc4f1a2)
 
 ### 2.3 Data Model
 
-
+![Entity Relationship Diagram1](https://github.com/user-attachments/assets/b835f094-4f3d-4ac3-9daf-5a303226d042)
 
 ## 3. Usability analysis
 
