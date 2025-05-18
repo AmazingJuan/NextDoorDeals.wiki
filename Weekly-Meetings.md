@@ -281,7 +281,7 @@ Here contributors will answer the following questions in order to measure progre
 - Ensure focus on data analytics for sprint 3
 </details>
 
-### Weekly after semana santa
+### Weekly 11
 <details>
 <summary>María Acevedo Suárez</summary>
 
@@ -306,7 +306,7 @@ Here contributors will answer the following questions in order to measure progre
 - Ensure focus on data analytics for sprint 3
 </details>
 
-### Weekly idk
+### Weekly 12
 <details>
 <summary>María Acevedo Suárez</summary>
 
@@ -331,7 +331,7 @@ Here contributors will answer the following questions in order to measure progre
 - Ensure focus on data analytics for sprint 3
 </details>
 
-### Weekly sprint 4
+### Weekly 13
 <details>
 <summary>María Acevedo Suárez</summary>
 
